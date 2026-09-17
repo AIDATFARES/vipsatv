@@ -1,6 +1,6 @@
-# SMARTSGI - Smart & Reliable IPTV
+# NigmaTv - Next-Gen 4K IPTV Streaming
 
-Production web application for **SMARTSGI** (`http://www.smartsgi.stream/`).
+Production web application for **NigmaTv** (`https://www.nigmatv.stream/`).
 
 ## Getting Started
 
@@ -27,8 +27,8 @@ npm run start
 
 ## Technology Stack
 
-- Next.js (App Router, Turbopack)
-- React
-- Tailwind CSS
+- Next.js 16 (App Router, Turbopack)
+- React 19
+- Tailwind CSS 4
 - Lucide React Icons
-
+- Framer Motion

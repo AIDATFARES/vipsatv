@@ -60,14 +60,14 @@ const plans: Plan[] = [
 ];
 
 const planFeatures = [
-  "Live TV channels worldwide",
-  "Movies & Series on-demand catalog",
+  "22,000+ Live TV channels worldwide",
+  "120,000+ Movies & Series on-demand catalog",
   "Ultra HD, Full HD & HD streams",
   "Electronic Program Guide (EPG)",
   "Multi-device ecosystem support",
-  "Regular playlist updates",
+  "Regular automated playlist updates",
   "24/7 dedicated customer assistance",
-  "Optimized anti-freeze streaming",
+  "Next-gen anti-freeze streaming engine",
 ];
 
 const includedFeatures = [
@@ -115,7 +115,7 @@ const billingQuestions = [
     answer: (
       <>
         We support recognized payment options including major credit/debit cards, PayPal, and cryptocurrencies (Bitcoin, USDT). For custom payment inquiries, reach out via WhatsApp or our{" "}
-        <Link href="/contact" className="text-[#C084FC] underline hover:text-white">
+        <Link href="/contact" className="text-[#00F0FF] underline hover:text-white">
           contact page
         </Link>.
       </>
@@ -130,7 +130,7 @@ const billingQuestions = [
     answer: (
       <>
         No automated surprise charges. When your subscription period nears expiration, you receive a reminder allowing you to renew manually at your convenience. Review our{" "}
-        <Link href="/refund-policy" className="text-[#C084FC] underline hover:text-white">
+        <Link href="/refund-policy" className="text-[#00F0FF] underline hover:text-white">
           refund policy
         </Link>{" "}
         for details.
@@ -138,15 +138,11 @@ const billingQuestions = [
     )
   },
   { 
-    question: "4. Can I change my active connection count?", 
+    question: "4. Can I become an IPTV Reseller?", 
     answer: (
       <>
-        Yes! If you need to add device connections for additional rooms in your household, contact our{" "}
-        <Link href="/contact" className="text-[#C084FC] underline hover:text-white">
-          support team
-        </Link>{" "}
-        or learn about our{" "}
-        <Link href="/reseller" className="text-[#C084FC] underline hover:text-white">
+        Yes, we provide full reseller panels with dedicated credits, customizable DNS, and sub-reseller management. Learn more on our{" "}
+        <Link href="/reseller" className="text-[#00F0FF] underline hover:text-white">
           reseller panel
         </Link>.
       </>
@@ -167,39 +163,39 @@ export default function PricingPageContent() {
 
   const handleSubscribe = (plan: Plan) => {
     const message = encodeURIComponent(
-      `Hello! I would like to purchase the SMARTSGI ${plan.name} plan for ${devices} device connection${devices > 1 ? "s" : ""} ($${calculateTotalPrice(plan)}).`
+      `Hello! I would like to purchase the NigmaTv ${plan.name} plan for ${devices} device connection${devices > 1 ? "s" : ""} ($${calculateTotalPrice(plan)}).`
     );
     window.open(`https://wa.me/447882781998?text=${message}`, "_blank", "noopener,noreferrer");
   };
 
   return (
-    <div className="relative overflow-hidden bg-[#05030B] text-[#F8FAFC] py-16 sm:py-24">
+    <div className="relative overflow-hidden bg-[#030712] text-[#F8FAFC] py-16 sm:py-24">
       {/* Background Ambient Glow */}
-      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[400px] glow-purple blur-[160px] pointer-events-none rounded-full opacity-35" />
+      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[400px] glow-cyan blur-[160px] pointer-events-none rounded-full opacity-25" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Page Header */}
         <header className="mx-auto max-w-3xl text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#9B3FF2]/30 bg-[#9B3FF2]/10 mb-4">
-            <Sparkles className="w-3.5 h-3.5 text-[#C084FC]" />
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#C084FC]">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#00F0FF]/30 bg-[#00F0FF]/10 mb-4">
+            <Sparkles className="w-3.5 h-3.5 text-[#00F0FF]" />
+            <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00F0FF]">
               Transparent Pricing
             </span>
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight uppercase">
-            <span className="text-white block sm:inline">SMARTSGI </span>
+            <span className="text-white block sm:inline">NigmaTv </span>
             <span className="text-gradient-hero block sm:inline">Subscription Plans</span>
           </h1>
-          <p className="mx-auto mt-6 text-base sm:text-lg text-[#A8A0B8] leading-relaxed max-w-2xl">
-            Select your preferred subscription period. Enjoy larger savings on longer durations and connect your whole home with multi-device options. Browse our <Link href="/channels" className="text-white/90 hover:text-[#C084FC] underline decoration-[#9B3FF2]/40 underline-offset-2 transition-colors">complete channel lineup</Link> or learn <Link href="/how-it-works" className="text-white/90 hover:text-[#FF8A1F] underline decoration-[#FF8A1F]/40 underline-offset-2 transition-colors">how it works</Link>.
+          <p className="mx-auto mt-6 text-base sm:text-lg text-[#94A3B8] leading-relaxed max-w-2xl">
+            Select your preferred subscription period. Enjoy larger savings on longer durations and connect your whole home with multi-device options. Browse our <Link href="/channels" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">complete channel lineup</Link> or learn <Link href="/how-it-works" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">how it works</Link>.
           </p>
-          <div className="mt-4 flex items-center justify-center gap-4 text-xs font-semibold text-[#777083]">
-            <Link href="/installation" className="text-[#C084FC] hover:text-white underline transition-colors">
+          <div className="mt-4 flex items-center justify-center gap-4 text-xs font-semibold text-[#64748B]">
+            <Link href="/installation" className="text-[#00F0FF] hover:text-white underline transition-colors">
               Setup Guides
             </Link>
             <span>•</span>
-            <Link href="/channels" className="text-[#C084FC] hover:text-white underline transition-colors">
+            <Link href="/channels" className="text-[#00F0FF] hover:text-white underline transition-colors">
               Channel Lineup
             </Link>
           </div>
@@ -207,12 +203,12 @@ export default function PricingPageContent() {
 
         {/* Device Switcher */}
         <div className="flex flex-col items-center justify-center mb-16">
-          <div className="flex items-center gap-2 mb-3 text-xs font-bold uppercase tracking-widest text-[#A8A0B8]">
-            <Tv className="w-4 h-4 text-[#C084FC]" />
+          <div className="flex items-center gap-2 mb-3 text-xs font-bold uppercase tracking-widest text-[#94A3B8]">
+            <Tv className="w-4 h-4 text-[#00F0FF]" />
             <span>Select Active Connections</span>
           </div>
 
-          <div className="inline-flex p-1.5 rounded-full border border-white/[0.08] bg-[#080511]/80 backdrop-blur-md">
+          <div className="inline-flex p-1.5 rounded-full border border-white/[0.08] bg-[#060B18]/80 backdrop-blur-md">
             {[1, 2, 3].map((num) => {
               const active = devices === num;
               return (
@@ -222,8 +218,8 @@ export default function PricingPageContent() {
                   onClick={() => setDevices(num)}
                   className={`px-5 sm:px-7 py-2.5 rounded-full text-xs sm:text-sm font-extrabold tracking-wider transition-all duration-300 uppercase ${
                     active
-                      ? "bg-gradient-to-r from-[#9B3FF2] to-[#9333EA] text-white shadow-[0_0_20px_rgba(155,63,242,0.5)]"
-                      : "text-[#A8A0B8] hover:text-white"
+                      ? "bg-gradient-to-r from-[#00F0FF] to-[#0891B2] text-[#030712] font-black shadow-[0_0_20px_rgba(0,240,255,0.45)]"
+                      : "text-[#94A3B8] hover:text-white"
                   }`}
                 >
                   {num} Device{num > 1 ? "s" : ""}
@@ -244,9 +240,9 @@ export default function PricingPageContent() {
                 key={plan.id}
                 className={`relative flex flex-col rounded-3xl p-6 sm:p-7 transition-all duration-300 ${
                   isFeatured
-                    ? "glass-card-featured border-[#9B3FF2] md:-translate-y-2"
+                    ? "glass-card-featured border-[#00F0FF] md:-translate-y-2 shadow-[0_0_35px_rgba(0,240,255,0.2)]"
                     : isValue
-                    ? "glass-card border-[#FF7A00]/40 shadow-[0_0_25px_rgba(255,122,0,0.15)]"
+                    ? "glass-card border-[#6366F1]/50 shadow-[0_0_25px_rgba(99,102,241,0.2)]"
                     : "glass-card"
                 }`}
               >
@@ -255,9 +251,9 @@ export default function PricingPageContent() {
                     <span
                       className={`px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider text-white shadow-md ${
                         isFeatured
-                          ? "bg-gradient-to-r from-[#9B3FF2] to-[#EC4899]"
+                          ? "bg-gradient-to-r from-[#00F0FF] to-[#0891B2] text-[#030712] font-black"
                           : isValue
-                          ? "bg-gradient-to-r from-[#FF7A00] to-[#FF8A1F]"
+                          ? "bg-gradient-to-r from-[#4F46E5] to-[#6366F1]"
                           : "bg-white/10 border border-white/20"
                       }`}
                     >
@@ -268,11 +264,11 @@ export default function PricingPageContent() {
 
                 <div className="text-center pt-2 pb-5 border-b border-white/[0.08]">
                   <h3 className="text-lg font-black text-white tracking-wide uppercase mb-1">
-                    <Link href="/pricing" className="hover:text-[#C084FC] transition-colors">
+                    <Link href="/pricing" className="hover:text-[#00F0FF] transition-colors">
                       {plan.name}
                     </Link>
                   </h3>
-                  <span className="text-xs font-semibold text-[#A8A0B8]">
+                  <span className="text-xs font-semibold text-[#94A3B8]">
                     {devices} Connection{devices > 1 ? "s" : ""}
                   </span>
 
@@ -283,7 +279,7 @@ export default function PricingPageContent() {
                   </div>
 
                   <div className="mt-2.5 inline-block">
-                    <span className="text-[11px] font-bold text-[#C084FC] bg-[#9B3FF2]/10 border border-[#9B3FF2]/20 px-3 py-1 rounded-full">
+                    <span className="text-[11px] font-bold text-[#00F0FF] bg-[#00F0FF]/10 border border-[#00F0FF]/20 px-3 py-1 rounded-full">
                       ${calculateMonthlyRate(plan)} / month
                     </span>
                   </div>
@@ -292,7 +288,7 @@ export default function PricingPageContent() {
                 <ul className="py-6 space-y-3 flex-grow text-left">
                   {planFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-xs text-white/85">
-                      <Check className="w-4 h-4 shrink-0 text-[#C084FC] mt-0.5" />
+                      <Check className="w-4 h-4 shrink-0 text-[#00F0FF] mt-0.5" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -304,10 +300,10 @@ export default function PricingPageContent() {
                     onClick={() => handleSubscribe(plan)}
                     className={`w-full py-3.5 rounded-full text-xs font-black uppercase tracking-wider transition-all duration-300 shadow-md ${
                       isFeatured
-                        ? "btn-primary-purple hover:scale-105"
+                        ? "btn-primary-cyan hover:scale-105"
                         : isValue
-                        ? "btn-secondary-orange hover:scale-105"
-                        : "btn-outline-glass hover:border-[#9B3FF2]/50 hover:bg-[#9B3FF2]/20 text-white"
+                        ? "btn-secondary-indigo hover:scale-105"
+                        : "btn-outline-glass hover:border-[#00F0FF]/50 hover:bg-[#00F0FF]/10 text-white"
                     }`}
                   >
                     Subscribe Now
@@ -319,26 +315,26 @@ export default function PricingPageContent() {
         </div>
 
         {/* Free Trial Banner */}
-        <div className="max-w-3xl mx-auto rounded-2xl glass-card p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border-l-4 border-l-[#FF7A00] mb-24">
+        <div className="max-w-3xl mx-auto rounded-2xl glass-card p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border-l-4 border-l-[#00F0FF] mb-24">
           <div className="flex items-center gap-4 text-left">
-            <div className="w-12 h-12 rounded-xl bg-[#FF7A00]/10 border border-[#FF7A00]/30 flex items-center justify-center shrink-0">
-              <Zap className="w-6 h-6 text-[#FF8A1F]" />
+            <div className="w-12 h-12 rounded-xl bg-[#00F0FF]/10 border border-[#00F0FF]/30 flex items-center justify-center shrink-0">
+              <Zap className="w-6 h-6 text-[#00F0FF]" />
             </div>
             <div>
               <h4 className="text-lg font-black text-white uppercase tracking-wide">
                 Want to test before subscribing?
               </h4>
-              <p className="text-xs sm:text-sm text-[#A8A0B8]">
-                Request a 24-hour test line to verify stream stability on your favorite device using our <Link href="/installation" className="text-white/90 hover:text-[#FF8A1F] underline decoration-[#FF8A1F]/40 underline-offset-2 transition-colors">device guides</Link>.
+              <p className="text-xs sm:text-sm text-[#94A3B8]">
+                Request a 24-hour test line to verify stream stability on your favorite device using our <Link href="/installation" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">device guides</Link>.
               </p>
             </div>
           </div>
 
           <a
-            href="https://wa.me/447882781998?text=Hello,%20I%20would%20like%20to%20request%20a%20free%2024H%20trial%20for%20SMARTSGI."
+            href="https://wa.me/447882781998?text=Hello,%20I%20would%20like%20to%20request%20a%20free%2024H%20trial%20for%20NigmaTv."
             target="_blank"
             rel="noreferrer"
-            className="btn-secondary-orange px-7 py-3 text-xs font-black tracking-wider uppercase shrink-0"
+            className="btn-primary-cyan px-7 py-3 text-xs font-black tracking-wider uppercase shrink-0"
           >
             Get Free Trial
           </a>
@@ -348,10 +344,10 @@ export default function PricingPageContent() {
         <div className="mt-16 pt-16 border-t border-white/[0.08]">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl font-black text-white uppercase tracking-tight mb-4">
-              Everything Included in Every <Link href="/pricing" className="text-white hover:text-[#C084FC] underline decoration-[#9B3FF2]/50 underline-offset-4 transition-colors">Plan</Link>
+              Everything Included in Every <Link href="/pricing" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">NigmaTv Plan</Link>
             </h2>
-            <p className="text-[#A8A0B8] text-sm sm:text-base">
-              Regardless of duration, every SMARTSGI subscription includes full premium streaming capabilities across our <Link href="/channels" className="text-white/90 hover:underline">channels</Link> and <Link href="/installation" className="text-white/90 hover:underline">supported hardware</Link>.
+            <p className="text-[#94A3B8] text-sm sm:text-base">
+              Regardless of duration, every NigmaTv subscription includes full premium streaming capabilities across our <Link href="/channels" className="text-white/90 hover:underline">channels</Link> and <Link href="/installation" className="text-white/90 hover:underline">supported hardware</Link>.
             </p>
           </div>
 
@@ -360,16 +356,16 @@ export default function PricingPageContent() {
               const Icon = feat.icon;
               return (
                 <div key={feat.title} className="p-6 rounded-2xl glass-card flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#9B3FF2]/10 border border-[#9B3FF2]/30 flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-[#C084FC]" />
+                  <div className="w-11 h-11 rounded-xl bg-[#00F0FF]/10 border border-[#00F0FF]/30 flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5 text-[#00F0FF]" />
                   </div>
                   <div>
                     <h3 className="text-base font-black text-white tracking-wide mb-1">
-                      <Link href={feat.href} className="hover:text-[#C084FC] transition-colors">
+                      <Link href={feat.href} className="hover:text-[#00F0FF] transition-colors">
                         {feat.title}
                       </Link>
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#A8A0B8] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
                       {feat.text}
                     </p>
                   </div>
@@ -383,7 +379,7 @@ export default function PricingPageContent() {
         <div className="mt-20 max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
-              Pricing &amp; Billing <Link href="/faq" className="text-white hover:text-[#C084FC] underline decoration-[#9B3FF2]/50 underline-offset-4 transition-colors">Questions</Link>
+              NigmaTv Pricing &amp; Billing <Link href="/faq" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">Questions</Link>
             </h2>
           </div>
 
@@ -391,7 +387,7 @@ export default function PricingPageContent() {
             {billingQuestions.map((item, idx) => (
               <div key={idx} className="p-6 rounded-2xl glass-card">
                 <h3 className="text-base font-bold text-white mb-2">{item.question}</h3>
-                <p className="text-sm text-[#A8A0B8] leading-relaxed">{item.answer}</p>
+                <p className="text-sm text-[#94A3B8] leading-relaxed">{item.answer}</p>
               </div>
             ))}
           </div>
