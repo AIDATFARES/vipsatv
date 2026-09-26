@@ -10,10 +10,12 @@ import GlobalCoverageSection from "@/components/home/GlobalCoverageSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import FAQSection from "@/components/home/FAQSection";
 import SupportCtaSection from "@/components/home/SupportCtaSection";
+import type { Metadata } from "next";
 
-export const metadata = {
-  title: "NigmaTv | Best IPTV Subscription USA, Canada & Europe",
-  description: "Stream 4K live TV, sports, movies & international channels with NigmaTv. Anti-freeze server, 99.9% uptime, instant setup & 24h free trial.",
+export const metadata: Metadata = {
+  title: "VIPSATV | Best IPTV Subscription 2026 · USA, Canada, UK & Europe",
+  description:
+    "Join 45,000+ happy cord-cutters streaming live TV, sports, movies and international series in 4K UHD with VIPSATV. Instant activation & anti-buffer technology.",
   alternates: {
     canonical: "/",
   },
@@ -21,7 +23,7 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="flex-col flex min-h-screen bg-[#030712] text-[#F8FAFC]">
+    <main className="flex-col flex min-h-screen bg-[#07080D] text-[#F8FAFC]">
       {/* 1. Centered Hero Section */}
       <HeroSection />
 
@@ -40,7 +42,7 @@ export default function Home() {
       {/* 6. Sports, Movies & Shows Showcase */}
       <EntertainmentShowcase />
 
-      {/* 7. How To Get Started With NigmaTv (01, 02, 03) */}
+      {/* 7. How To Get Started With VIPSATV (01, 02, 03) */}
       <HowItWorksSection />
 
       {/* 8. Modern Stats Section */}

@@ -13,29 +13,46 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "NigmaTv | Best IPTV Subscription USA, Canada & Europe",
-  description: "Stream 4K live TV, sports, movies & international channels with NigmaTv. Anti-freeze server, 99.9% uptime, instant setup & 24h free trial.",
-  metadataBase: new URL("https://www.nigmatv.stream"),
+  metadataBase: new URL("https://www.vipsatv.pro"),
+  title: {
+    default: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
+    template: "%s | VIPSATV™",
+  },
+  description:
+    "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
+  keywords: [
+    "VIPSATV",
+    "IPTV subscription",
+    "best IPTV provider 2026",
+    "premium IPTV",
+    "4K IPTV streams",
+    "live sports IPTV",
+    "anti-freeze IPTV",
+    "buy IPTV",
+    "Firestick IPTV",
+  ],
   icons: {
     icon: "/icon.png",
     shortcut: "/favicon.ico",
     apple: "/apple-icon.png",
   },
   alternates: {
-    canonical: "/",
+    canonical: "https://www.vipsatv.pro",
   },
   openGraph: {
-    title: "NigmaTv | Best IPTV Subscription USA, Canada & Europe",
-    description: "Stream 4K live TV, sports, movies & international channels with NigmaTv. Anti-freeze server, 99.9% uptime, instant setup & 24h free trial.",
-    url: "https://www.nigmatv.stream",
-    siteName: "NigmaTv",
+    title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
+    description:
+      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
+    url: "https://www.vipsatv.pro",
+    siteName: "VIPSATV",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "NigmaTv | Best IPTV Subscription USA, Canada & Europe",
-    description: "Stream 4K live TV, sports, movies & international channels with NigmaTv. Anti-freeze server, 99.9% uptime, instant setup & 24h free trial.",
+    title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
+    description:
+      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
   },
 };
 
@@ -46,18 +63,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`dark ${inter.variable}`}>
-      <body className="bg-[#030712] text-[#F8FAFC] font-sans min-h-screen flex flex-col antialiased bg-grid-pattern selection:bg-[#00F0FF] selection:text-[#030712]">
+      <body className="bg-[#07080D] text-[#F8FAFC] font-sans min-h-screen flex flex-col antialiased bg-grid-pattern selection:bg-[#FFB800] selection:text-[#07080D]">
         {/* Sticky Fixed Header */}
         <Navbar />
 
         {/* Page Content */}
         <div className="flex-grow flex flex-col">{children}</div>
 
-        {/* Modern NigmaTv Footer */}
-        <footer className="w-full mt-auto border-t border-white/[0.08] bg-[#060B18] relative overflow-hidden">
+        {/* Modern VIPSATV Footer */}
+        <footer className="w-full mt-auto border-t border-white/[0.08] bg-[#0A0D18] relative overflow-hidden">
           {/* Subtle Ambient Glow */}
-          <div className="absolute bottom-0 left-1/4 w-[500px] h-[250px] glow-cyan blur-[140px] pointer-events-none opacity-20" />
-          <div className="absolute top-0 right-1/4 w-[400px] h-[200px] glow-indigo blur-[140px] pointer-events-none opacity-15" />
+          <div className="absolute bottom-0 left-1/4 w-[500px] h-[250px] glow-gold blur-[140px] pointer-events-none opacity-20" />
+          <div className="absolute top-0 right-1/4 w-[400px] h-[200px] glow-purple blur-[140px] pointer-events-none opacity-15" />
 
           <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-16 relative z-10">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
@@ -68,10 +85,10 @@ export default function RootLayout({
                   <BrandLogo />
                 </Link>
                 <p className="text-sm text-[#94A3B8] leading-relaxed max-w-sm">
-                  NigmaTv delivers next-generation high-definition IPTV streaming with ultra-fast anti-freeze server technology, broad multi-device support, and instant 24/7 activation.
+                  VIPSATV delivers next-generation high-definition IPTV streaming with ultra-fast anti-freeze server technology, broad multi-device support, and instant 24/7 activation.
                 </p>
-                <div className="flex items-center gap-2 pt-2 text-xs font-semibold text-[#00F0FF]">
-                  <span className="w-2 h-2 rounded-full bg-[#00F0FF] animate-pulse" />
+                <div className="flex items-center gap-2 pt-2 text-xs font-semibold text-[#FFB800]">
+                  <span className="w-2 h-2 rounded-full bg-[#FFB800] animate-pulse shadow-[0_0_8px_#FFB800]" />
                   <span>Network Systems Online · 99.9% Uptime Monitored</span>
                 </div>
               </div>
@@ -82,12 +99,12 @@ export default function RootLayout({
                   Quick Links
                 </h4>
                 <ul className="space-y-2.5 text-sm text-[#94A3B8]">
-                  <li><Link href="/" className="hover:text-[#00F0FF] transition-colors">Home</Link></li>
-                  <li><Link href="/pricing" className="hover:text-[#00F0FF] transition-colors">IPTV Subscription</Link></li>
-                  <li><Link href="/#pricing" className="hover:text-[#00F0FF] transition-colors">Pricing</Link></li>
-                  <li><Link href="/channels" className="hover:text-[#00F0FF] transition-colors">Channel List</Link></li>
-                  <li><Link href="/installation" className="hover:text-[#00F0FF] transition-colors">Tutorials</Link></li>
-                  <li><Link href="/contact" className="hover:text-[#00F0FF] transition-colors">Contact</Link></li>
+                  <li><Link href="/" className="hover:text-[#FFB800] transition-colors">Home</Link></li>
+                  <li><Link href="/pricing" className="hover:text-[#FFB800] transition-colors">IPTV Subscription</Link></li>
+                  <li><Link href="/#pricing" className="hover:text-[#FFB800] transition-colors">Pricing</Link></li>
+                  <li><Link href="/channels" className="hover:text-[#FFB800] transition-colors">Channel List</Link></li>
+                  <li><Link href="/installation" className="hover:text-[#FFB800] transition-colors">Tutorials</Link></li>
+                  <li><Link href="/contact" className="hover:text-[#FFB800] transition-colors">Contact</Link></li>
                 </ul>
               </div>
 
@@ -97,11 +114,11 @@ export default function RootLayout({
                   Support
                 </h4>
                 <ul className="space-y-2.5 text-sm text-[#94A3B8]">
-                  <li><Link href="/faq" className="hover:text-[#00F0FF] transition-colors">FAQ</Link></li>
-                  <li><Link href="/contact" className="hover:text-[#00F0FF] transition-colors">Contact Support</Link></li>
-                  <li><Link href="/installation" className="hover:text-[#00F0FF] transition-colors">Setup Guides</Link></li>
-                  <li><Link href="/reseller" className="hover:text-[#00F0FF] transition-colors">Reseller Panel</Link></li>
-                  <li><Link href="/how-it-works" className="hover:text-[#00F0FF] transition-colors">How It Works</Link></li>
+                  <li><Link href="/faq" className="hover:text-[#FFB800] transition-colors">FAQ</Link></li>
+                  <li><Link href="/contact" className="hover:text-[#FFB800] transition-colors">Contact Support</Link></li>
+                  <li><Link href="/installation" className="hover:text-[#FFB800] transition-colors">Setup Guides</Link></li>
+                  <li><Link href="/reseller" className="hover:text-[#FFB800] transition-colors">Reseller Panel</Link></li>
+                  <li><Link href="/how-it-works" className="hover:text-[#FFB800] transition-colors">How It Works</Link></li>
                 </ul>
               </div>
 
@@ -111,9 +128,9 @@ export default function RootLayout({
                   Legal
                 </h4>
                 <ul className="space-y-2.5 text-sm text-[#94A3B8]">
-                  <li><Link href="/privacy-policy" className="hover:text-[#00F0FF] transition-colors">Privacy Policy</Link></li>
-                  <li><Link href="/refund-policy" className="hover:text-[#00F0FF] transition-colors">Refund Policy</Link></li>
-                  <li><Link href="/dmca" className="hover:text-[#00F0FF] transition-colors">DMCA Disclaimer</Link></li>
+                  <li><Link href="/privacy-policy" className="hover:text-[#FFB800] transition-colors">Privacy Policy</Link></li>
+                  <li><Link href="/refund-policy" className="hover:text-[#FFB800] transition-colors">Refund Policy</Link></li>
+                  <li><Link href="/dmca" className="hover:text-[#FFB800] transition-colors">DMCA Disclaimer</Link></li>
                 </ul>
               </div>
 
@@ -121,7 +138,7 @@ export default function RootLayout({
 
             {/* Bottom Row */}
             <div className="pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#64748B]">
-              <p>© {new Date().getFullYear()} NigmaTv. Next-Gen 4K Streaming. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} VIPSATV. Next-Gen 4K Streaming. All rights reserved.</p>
               <div className="flex items-center gap-4">
                 <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
                 <span>•</span>

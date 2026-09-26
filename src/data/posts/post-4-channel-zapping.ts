@@ -1,4 +1,4 @@
-import { BlogPost } from "../blog";
+﻿import { BlogPost } from "../blog";
 
 export const post4: BlogPost = {
   id: "4",
@@ -9,7 +9,7 @@ export const post4: BlogPost = {
   category: "Troubleshooting",
   date: "2026-03-04",
   readTime: "25 min read",
-  author: "NigmaTv Streaming Optimization Team",
+  author: "VIPSATV Streaming Optimization Team",
   image: "/blog/fix-slow-iptv-channel-switching.jpg",
   coverImage: "/blog/fix-slow-iptv-channel-switching.jpg",
   metaTitle: "IPTV Channel Switching Slow? How to Fix Zapping Delays (2026)",
@@ -32,7 +32,7 @@ To understand where switching delays originate, you must look beneath the user i
 [1. User Clicks Remote] 
          |
          v
-[2. DNS Lookup: line.nigmatv.stream -> IP: 185.x.x.x] (~20-100ms)
+[2. DNS Lookup: line.vipsatv.pro -> IP: 185.x.x.x] (~20-100ms)
          |
          v
 [3. TCP 3-Way Handshake / TLS Session Negotiation] (~40-80ms)
@@ -54,7 +54,7 @@ To understand where switching delays originate, you must look beneath the user i
 \`\`\`
 
 ### Stage 1: DNS Resolution (Domain Name Service)
-If your player connects to an IPTV server using a domain name (e.g., \`line.nigmatv.stream\`), your device must first query a DNS server to translate that domain into a numerical IP address. If your home router relies on slow, default ISP DNS servers, this initial resolution step alone can introduce 150 to 300 milliseconds of dead latency before a single byte of video data is even requested.
+If your player connects to an IPTV server using a domain name (e.g., \`line.vipsatv.pro\`), your device must first query a DNS server to translate that domain into a numerical IP address. If your home router relies on slow, default ISP DNS servers, this initial resolution step alone can introduce 150 to 300 milliseconds of dead latency before a single byte of video data is even requested.
 
 ### Stage 2: TCP Handshake and Transport Negotiation
 Once the IP address is known, your streaming device establishes a Transmission Control Protocol (TCP) socket connection with the streaming server. This requires a standard three-way handshake (SYN, SYN-ACK, ACK). If the stream is delivered over encrypted HTTPS, an additional Transport Layer Security (TLS) handshake occurs to negotiate encryption cipher keys.
@@ -63,7 +63,7 @@ Once the IP address is known, your streaming device establishes a Transmission C
 Your player issues an HTTP GET request containing your subscription credentials:
 \`\`\`http
 GET /live/username/password/12345.ts HTTP/1.1
-Host: line.nigmatv.stream:8080
+Host: line.vipsatv.pro:8080
 User-Agent: TiviMate/5.0.4
 \`\`\`
 The IPTV origin server or load balancer queries its database to confirm account validity, verify concurrent connection tokens, and authorize the transport socket.
@@ -79,7 +79,7 @@ This is the single most critical factor in channel switching speed. Digital vide
 
 **The Golden Rule of Video Decoding:** A hardware video decoder **cannot** begin rendering video from a P-frame or B-frame. It must wait until an **I-frame (IDR keyframe)** arrives in the data stream.
 - If a broadcast encoder produces an I-frame only once every **2 seconds (GOP = 60 at 30 FPS)**, and your player connects just 100 milliseconds after an I-frame passed, your player must sit idle for **1.9 seconds** downloading unusable P-frames before the next I-frame arrives to start video rendering!
-- Professional streaming providers like [**NigmaTv**](/) configure real-time hardware encoders with dense, optimized keyframe intervals (GOP = 1.0 second or less), drastically slashing this waiting interval.
+- Professional streaming providers like [**VIPSATV**](/) configure real-time hardware encoders with dense, optimized keyframe intervals (GOP = 1.0 second or less), drastically slashing this waiting interval.
 
 ### Stage 6: Client Buffer Pre-Allocation
 Once the keyframe arrives, your player application downloads a specified amount of video data into local RAM before engaging the display engine to protect against network jitter.
@@ -168,7 +168,7 @@ An M3U playlist is a static text document. In modern IPTV, an uncurated M3U play
 
 ### The Superiority of Xtream Codes API
 Xtream Codes API replaces static files with dynamic, lightweight HTTP REST queries:
-- The player connects directly to the server database using your Server URL (\`http://line.nigmatv.stream:8080\`), Username, and Password.
+- The player connects directly to the server database using your Server URL (\`http://line.vipsatv.pro:8080\`), Username, and Password.
 - Channel metadata, live categories, and EPG schedules are queried in lightweight, modular JSON fragments.
 - When you click a channel, the request is instantaneous, bypassing local file parsing bottlenecks entirely.
 
@@ -226,7 +226,7 @@ For hardware setup walkthroughs across all major platforms, review our [**device
 
 ## 7. Comparative Channel Zapping Benchmark Across Top Players
 
-Below are real-world technical benchmarks measuring channel switching speed (from remote press to first progressive frame render) across different hardware and player configurations using a high-performance [**NigmaTv stream feed**](/channels):
+Below are real-world technical benchmarks measuring channel switching speed (from remote press to first progressive frame render) across different hardware and player configurations using a high-performance [**VIPSATV stream feed**](/channels):
 
 | Hardware Platform | Player Application | Connection Protocol | Buffer Setting | Average Zapping Speed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -374,5 +374,5 @@ Experiencing instantaneous, fluid channel zapping transforms IPTV from a sluggis
 
 By switching from bulky M3U files to structured **Xtream Codes API**, configuring your player buffer to a lean **1.0 to 1.5 seconds**, activating **Hardware (HW) video decoding**, and utilizing **fast public DNS resolvers**, you eliminate latency at every stage of the transmission pipeline.
 
-At **NigmaTv**, our enterprise-grade streaming infrastructure is optimized specifically for rapid, anti-freeze channel delivery with dense encoder keyframe intervals and distributed edge CDN routing. Experience the difference by exploring our [**subscription plans**](/pricing), browsing our [**channel lineups**](/channels), or connecting with our 24/7 [**support team**](/contact) today.`
+At **VIPSATV**, our enterprise-grade streaming infrastructure is optimized specifically for rapid, anti-freeze channel delivery with dense encoder keyframe intervals and distributed edge CDN routing. Experience the difference by exploring our [**subscription plans**](/pricing), browsing our [**channel lineups**](/channels), or connecting with our 24/7 [**support team**](/contact) today.`
 };

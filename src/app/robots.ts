@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://www.nigmatv.stream/sitemap.xml',
+    sitemap: 'https://www.vipsatv.pro/sitemap.xml',
   };
 }

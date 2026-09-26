@@ -3,21 +3,21 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 export default function BlogOfferCard() {
   return (
-    <div className="w-full glass-card rounded-3xl p-6 md:p-8 my-10 border-[#00F0FF]/30 relative overflow-hidden group">
+    <div className="w-full glass-card rounded-3xl p-6 md:p-8 my-10 border-[#FFB800]/30 relative overflow-hidden group">
       {/* Ambient Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#00F0FF]/15 via-transparent to-[#6366F1]/10 opacity-60 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#FFB800]/15 via-transparent to-[#A855F7]/10 opacity-60 pointer-events-none" />
       
       <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="flex-1">
           <div className="flex items-center gap-2 mb-3">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#00F0FF]/15 text-[#00F0FF] text-xs font-bold uppercase tracking-wider border border-[#00F0FF]/30">
-              <Sparkles className="w-3.5 h-3.5 text-[#00F0FF]" />
-              Next-Gen 4K IPTV
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFB800]/15 text-[#FFB800] text-xs font-bold uppercase tracking-wider border border-[#FFB800]/30">
+              <Sparkles className="w-3.5 h-3.5 text-[#FFB800]" />
+              Ultra-Premium 4K IPTV
             </span>
           </div>
           
           <h3 className="text-2xl md:text-3xl font-black text-white mb-2">
-            Experience <Link href="/pricing" className="text-gradient-hero hover:underline">NigmaTv</Link>
+            Experience <Link href="/pricing" className="text-gradient-hero hover:underline">VIPSATV</Link>
           </h3>
           
           <p className="text-[#94A3B8] text-sm md:text-base mb-0 max-w-2xl leading-relaxed">
@@ -27,10 +27,10 @@ export default function BlogOfferCard() {
         
         <div className="shrink-0 w-full md:w-auto mt-2 md:mt-0">
           <Link 
-            href="/pricing"
-            className="btn-primary-cyan w-full md:w-auto px-8 py-3.5 text-xs font-black uppercase tracking-wider gap-2 group/btn"
+            href="/pricing" 
+            className="btn-primary-gold w-full md:w-auto px-8 py-3.5 text-xs font-black uppercase tracking-wider gap-2 group/btn"
           >
-            <span>View NigmaTv Plans</span>
+            <span>View VIPSATV Plans</span>
             <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
           </Link>
         </div>

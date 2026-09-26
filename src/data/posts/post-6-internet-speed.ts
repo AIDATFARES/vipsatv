@@ -1,4 +1,4 @@
-import { BlogPost } from "../blog";
+﻿import { BlogPost } from "../blog";
 
 export const post6: BlogPost = {
   id: "6",
@@ -9,7 +9,7 @@ export const post6: BlogPost = {
   category: "Troubleshooting",
   date: "2026-03-06",
   readTime: "25 min read",
-  author: "NigmaTv Network Architecture Team",
+  author: "VIPSATV Network Architecture Team",
   image: "/blog/internet-speed-for-iptv-guide.jpg",
   coverImage: "/blog/internet-speed-for-iptv-guide.jpg",
   metaTitle: "What Internet Speed Do You Need for IPTV? (2026 Bandwidth Guide)",
@@ -169,7 +169,7 @@ Powerline adapters transmit network data signals across your home's existing cop
 
 ## 6. TCP Congestion Control Algorithms: BBR vs. CUBIC in Live Streaming
 
-Beneath the operating system level, how network servers manage data packet delivery is governed by **TCP Congestion Control Algorithms**. Understanding this mathematical framework reveals why modern streaming architectures like NigmaTv outperform legacy providers.
+Beneath the operating system level, how network servers manage data packet delivery is governed by **TCP Congestion Control Algorithms**. Understanding this mathematical framework reveals why modern streaming architectures like VIPSATV outperform legacy providers.
 
 \`\`\`
 [Legacy CUBIC TCP] : Increases speed until packets drop -> Panics & halves speed! (Buffering!)
@@ -286,7 +286,7 @@ Using a computer or mobile diagnostic app connected to the same network as your 
   \`\`\`
 - Inspect the final summary: Packet loss must be **0.0%**. If loss exceeds 1%, contact your ISP to inspect physical fiber lines or replace aging cable modems.
 
-If your network metrics pass all benchmarks but streaming issues persist, explore our troubleshooting guide on [**fixing slow IPTV channel switching**](/blog/fix-slow-iptv-channel-switching) or reach out to [**NigmaTv technical support**](/contact).
+If your network metrics pass all benchmarks but streaming issues persist, explore our troubleshooting guide on [**fixing slow IPTV channel switching**](/blog/fix-slow-iptv-channel-switching) or reach out to [**VIPSATV technical support**](/contact).
 
 ---
 
@@ -369,5 +369,5 @@ Cutting the cord and enjoying high-definition global television should be a seam
 
 By securing an internet plan with **sufficient bandwidth headroom (30 to 50 Mbps per screen)**, eliminating wireless packet loss through **Cat6 Ethernet hardwiring**, suppressing bufferbloat with **router SQM**, and shielding your connection with **fast public DNS and VPN encryption**, you establish a bulletproof streaming foundation.
 
-At **NigmaTv**, our global server architecture is paired with Tier-1 CDN edge routing to ensure that your home network receives consistent, unthrottled video feeds around the clock. Explore our transparent [**subscription plans**](/pricing), check our comprehensive [**live channel directory**](/channels), or connect with our 24/7 [**support team**](/contact) today.`
+At **VIPSATV**, our global server architecture is paired with Tier-1 CDN edge routing to ensure that your home network receives consistent, unthrottled video feeds around the clock. Explore our transparent [**subscription plans**](/pricing), check our comprehensive [**live channel directory**](/channels), or connect with our 24/7 [**support team**](/contact) today.`
 };

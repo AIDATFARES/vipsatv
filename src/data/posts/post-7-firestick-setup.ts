@@ -1,4 +1,4 @@
-import { BlogPost } from "../blog";
+﻿import { BlogPost } from "../blog";
 
 export const post7: BlogPost = {
   id: "7",
@@ -9,7 +9,7 @@ export const post7: BlogPost = {
   category: "Guides",
   date: "2026-03-07",
   readTime: "26 min read",
-  author: "NigmaTv Fire TV Specialist Group",
+  author: "VIPSATV Fire TV Specialist Group",
   image: "/blog/setup-iptv-on-firestick.jpg",
   coverImage: "/blog/setup-iptv-on-firestick.jpg",
   metaTitle: "How to Watch IPTV on Firestick: Complete Setup Guide (2026)",
@@ -131,15 +131,15 @@ For comprehensive hardware pairing tutorials across other devices, consult our [
 
 ---
 
-## 5. Step-by-Step Configuration: Pairing with NigmaTv Credentials
+## 5. Step-by-Step Configuration: Pairing with VIPSATV Credentials
 
-Once your chosen player application is installed on your Firestick, connecting to your [**NigmaTv subscription plan**](/pricing) follows a clean, secure sequence using the **Xtream Codes API**.
+Once your chosen player application is installed on your Firestick, connecting to your [**VIPSATV subscription plan**](/pricing) follows a clean, secure sequence using the **Xtream Codes API**.
 
 \`\`\`
 +-------------------------------------------------------------+
 | Connection Parameters Required                              |
-| Playlist Name : NigmaTv                                     |
-| Server URL    : http://line.nigmatv.stream:8080             |
+| Playlist Name : VIPSATV                                     |
+| Server URL    : http://line.vipsatv.pro:8080             |
 | Username      : [Your Assigned Account Username]            |
 | Password      : [Your Assigned Account Password]            |
 +-------------------------------------------------------------+
@@ -150,8 +150,8 @@ Once your chosen player application is installed on your Firestick, connecting t
 1. **Open Your Player App:** Launch TiviMate or IPTV Smarters Pro from your Firestick Apps menu.
 2. **Select Login Method:** On the initial setup screen, choose **"Add Playlist"** > **"Xtream Codes API"**. (Avoid static M3U text links if possible, as Xtream Codes provides dynamic EPG synchronization and faster channel loading).
 3. **Input Connection Parameters:**
-   - **Playlist Name:** Enter \`NigmaTv\`.
-   - **Server URL:** Type the server address exactly as provided in your activation message (e.g., \`http://line.nigmatv.stream:8080\`). Ensure no trailing spaces or typographical errors exist.
+   - **Playlist Name:** Enter \`VIPSATV\`.
+   - **Server URL:** Type the server address exactly as provided in your activation message (e.g., \`http://line.vipsatv.pro:8080\`). Ensure no trailing spaces or typographical errors exist.
    - **Username:** Enter your assigned username (case-sensitive).
    - **Password:** Enter your assigned password (case-sensitive).
 4. **Authorize and Sync:** Click **Add User** or **Next**. The player will communicate with the server database, verify account authorization, and download the live channel bouquets, movie catalogs, and electronic program guide data.
@@ -403,5 +403,5 @@ Fire OS does not feature an intuitive app-switcher swipe gesture. When you exit 
 
 The Amazon Fire TV Stick is an extraordinary streaming device that, when properly configured, delivers an unrivaled television viewing experience. By taking a few moments to unlock developer permissions, install a high-performance player like **TiviMate** or **IPTV Smarters Pro**, optimize Fire OS system settings, and establish a stable wired network connection, you transform your television into a cutting-edge multimedia center.
 
-At **NigmaTv**, our high-speed, anti-freeze streaming architecture is tailored to deliver lightning-fast channel zapping and fluid 60 FPS video on Amazon Fire TV hardware. Explore our flexible [**subscription plans**](/pricing), check our comprehensive [**live channel directory**](/channels), or connect with our 24/7 [**support team**](/contact) to start streaming today.`
+At **VIPSATV**, our high-speed, anti-freeze streaming architecture is tailored to deliver lightning-fast channel zapping and fluid 60 FPS video on Amazon Fire TV hardware. Explore our flexible [**subscription plans**](/pricing), check our comprehensive [**live channel directory**](/channels), or connect with our 24/7 [**support team**](/contact) to start streaming today.`
 };

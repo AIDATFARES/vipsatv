@@ -2,10 +2,18 @@ import type { Metadata } from "next";
 import ResellerPageContent from "@/components/reseller/ResellerPageContent";
 
 export const metadata: Metadata = {
-  title: "Become an IPTV Reseller | NigmaTv Reseller Panel",
-  description: "Join the NigmaTv Reseller Program. High-performance IPTV reseller management panel, flexible credit packages, sub-reseller accounts, and 24/7 technical support.",
+  title: "IPTV Reseller Panel & Program 2026 | VIPSATV™ Official",
+  description:
+    "Start your own IPTV business with VIPSATV. Industry-leading Xtream Codes management panel, credits that never expire, sub-reseller creation & 24/7 technical support.",
   alternates: {
     canonical: "/reseller",
+  },
+  openGraph: {
+    title: "IPTV Reseller Panel & Program 2026 | VIPSATV™ Official",
+    description:
+      "Start your own IPTV business with VIPSATV. Industry-leading Xtream Codes management panel, credits that never expire, sub-reseller creation & 24/7 technical support.",
+    url: "https://www.vipsatv.pro/reseller",
+    siteName: "VIPSATV",
   },
 };
 

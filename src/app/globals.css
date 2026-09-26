@@ -1,26 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #030712;
-  --color-background-subtle: #060B18;
-  --color-background-elevated: #0B132B;
+  --color-background: #07080D;
+  --color-background-subtle: #0D0F18;
+  --color-background-elevated: #131726;
   
-  --color-surface: #060B18;
+  --color-surface: #0D0F18;
   --color-on-surface: #F8FAFC;
   --color-on-surface-variant: #94A3B8;
   
-  --color-primary-cyan: #00F0FF;
-  --color-cyan-glow: #06B6D4;
-  --color-deep-cyan: #0891B2;
-  --color-bright-cyan: #38BDF8;
-  --color-light-cyan: #A5F3FC;
+  --color-primary-gold: #FFB800;
+  --color-gold-glow: #F59E0B;
+  --color-deep-gold: #D97706;
+  --color-bright-gold: #FDE047;
+  --color-light-gold: #FEF08A;
 
-  --color-indigo-primary: #6366F1;
-  --color-indigo-glow: #818CF8;
-  --color-deep-indigo: #4F46E5;
+  --color-purple-primary: #8B5CF6;
+  --color-purple-glow: #A855F7;
+  --color-deep-purple: #7C3AED;
 
   --color-emerald-accent: #10B981;
   --color-amber-accent: #F59E0B;
+  --color-crimson-accent: #F43F5E;
 
   --color-main-text: #F8FAFC;
   --color-secondary-text: #94A3B8;
@@ -35,7 +36,7 @@
   }
 
   body {
-    background-color: #030712;
+    background-color: #07080D;
     color: #F8FAFC;
     font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
     min-height: 100vh;
@@ -43,139 +44,159 @@
   }
 
   ::selection {
-    background: #00F0FF;
-    color: #030712;
+    background: #FFB800;
+    color: #07080D;
   }
 }
 
 /* -------------------------------------------------------------
-   Background Grid & Atmosphere
+   Background Grid & Atmosphere (VIPSATV Luxury Theme)
    ------------------------------------------------------------- */
 .bg-grid-pattern {
-  background-color: #030712;
+  background-color: #07080D;
   background-image:
-    linear-gradient(rgba(6, 182, 212, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(245, 158, 11, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 158, 11, 0.035) 1px, transparent 1px);
   background-size: 52px 52px;
 }
 
-.glow-cyan {
-  background: radial-gradient(circle, rgba(0, 240, 255, 0.22) 0%, rgba(6, 182, 212, 0.08) 45%, transparent 70%);
+.glow-gold {
+  background: radial-gradient(circle, rgba(255, 184, 0, 0.24) 0%, rgba(245, 158, 11, 0.08) 45%, transparent 70%);
 }
 
-.glow-indigo {
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(79, 70, 229, 0.08) 50%, transparent 70%);
+.glow-purple {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.24) 0%, rgba(124, 58, 237, 0.08) 50%, transparent 70%);
 }
 
-.glow-blue {
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.18) 0%, rgba(14, 165, 233, 0.05) 50%, transparent 70%);
+.glow-amber {
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(217, 119, 6, 0.06) 50%, transparent 70%);
+}
+
+.glow-crimson {
+  background: radial-gradient(circle, rgba(244, 63, 94, 0.2) 0%, rgba(225, 29, 72, 0.06) 50%, transparent 70%);
 }
 
 .glow-emerald {
   background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, rgba(5, 150, 105, 0.05) 50%, transparent 70%);
 }
 
-/* Backwards compatibility aliases for theme continuity */
-.glow-purple {
-  background: radial-gradient(circle, rgba(0, 240, 255, 0.20) 0%, rgba(99, 102, 241, 0.09) 45%, transparent 70%);
+/* Backward compatibility & seamless styling aliases */
+.glow-cyan {
+  background: radial-gradient(circle, rgba(255, 184, 0, 0.24) 0%, rgba(245, 158, 11, 0.08) 45%, transparent 70%);
+}
+
+.glow-indigo {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.24) 0%, rgba(124, 58, 237, 0.08) 50%, transparent 70%);
+}
+
+.glow-blue {
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.18) 0%, rgba(245, 158, 11, 0.05) 50%, transparent 70%);
 }
 
 .glow-violet {
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(129, 140, 248, 0.07) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.24) 0%, rgba(139, 92, 246, 0.07) 50%, transparent 70%);
 }
 
 .glow-orange {
-  background: radial-gradient(circle, rgba(0, 240, 255, 0.18) 0%, rgba(6, 182, 212, 0.06) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(255, 184, 0, 0.2) 0%, rgba(217, 119, 6, 0.06) 50%, transparent 70%);
 }
 
 .glow-magenta {
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.20) 0%, rgba(79, 70, 229, 0.06) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.2) 0%, rgba(168, 85, 247, 0.06) 50%, transparent 70%);
 }
 
 /* -------------------------------------------------------------
-   Glass Panels & Cards
+   Glass Panels & Luxury VIP Cards
    ------------------------------------------------------------- */
 .glass-card {
-  background: rgba(11, 19, 43, 0.45);
+  background: rgba(19, 23, 38, 0.55);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.07);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .glass-card:hover {
-  border-color: rgba(0, 240, 255, 0.4);
-  box-shadow: 0 0 30px rgba(0, 240, 255, 0.15);
+  border-color: rgba(255, 184, 0, 0.45);
+  box-shadow: 0 0 35px rgba(255, 184, 0, 0.16), 0 0 15px rgba(168, 85, 247, 0.1);
   transform: translateY(-2px);
 }
 
 .glass-card-featured {
-  background: rgba(0, 240, 255, 0.04);
+  background: rgba(255, 184, 0, 0.05);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(0, 240, 255, 0.5);
-  box-shadow: 0 0 40px rgba(0, 240, 255, 0.22);
+  border: 1px solid rgba(255, 184, 0, 0.55);
+  box-shadow: 0 0 45px rgba(255, 184, 0, 0.22), 0 0 20px rgba(168, 85, 247, 0.15);
 }
 
 .glass-header {
-  background: rgba(3, 7, 18, 0.85);
+  background: rgba(7, 8, 13, 0.88);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 /* -------------------------------------------------------------
-   Gradient Text & Accents
+   Gradient Text & Accents (VIPSATV Gold & Royal Violet)
    ------------------------------------------------------------- */
 .text-gradient-hero {
-  background: linear-gradient(135deg, #00F0FF 0%, #38BDF8 30%, #818CF8 70%, #6366F1 100%);
+  background: linear-gradient(135deg, #FFB800 0%, #FBBF24 30%, #C084FC 75%, #A855F7 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.text-gradient-cyan {
-  background: linear-gradient(135deg, #A5F3FC 0%, #00F0FF 50%, #06B6D4 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.text-gradient-indigo {
-  background: linear-gradient(135deg, #818CF8 0%, #6366F1 100%);
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FEF08A 0%, #FFB800 50%, #D97706 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-purple {
-  background: linear-gradient(135deg, #00F0FF 0%, #6366F1 100%);
+  background: linear-gradient(135deg, #C084FC 0%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, #FEF08A 0%, #FFB800 50%, #D97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-indigo {
+  background: linear-gradient(135deg, #C084FC 0%, #8B5CF6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-orange {
-  background: linear-gradient(135deg, #38BDF8 0%, #00F0FF 100%);
+  background: linear-gradient(135deg, #FDE047 0%, #FFB800 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* -------------------------------------------------------------
-   Buttons
+   Luxury Buttons & CTAs
    ------------------------------------------------------------- */
+.btn-primary-gold,
 .btn-primary-cyan,
 .btn-primary-purple {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #00F0FF 0%, #0891B2 100%);
-  color: #030712;
+  background: linear-gradient(135deg, #FFB800 0%, #D97706 100%);
+  color: #07080D;
   font-weight: 800;
   border-radius: 9999px;
-  box-shadow: 0 4px 25px rgba(0, 240, 255, 0.4);
+  box-shadow: 0 4px 25px rgba(255, 184, 0, 0.4);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  animation: pulse-glow-cyan 3.5s infinite ease-in-out;
+  animation: pulse-glow-gold 3.5s infinite ease-in-out;
 }
 
+.btn-primary-gold::before,
 .btn-primary-cyan::before,
 .btn-primary-purple::before {
   content: "";
@@ -187,7 +208,7 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.6),
+    rgba(255, 255, 255, 0.65),
     transparent
   );
   transform: skewX(-25deg);
@@ -195,35 +216,39 @@
   pointer-events: none;
 }
 
+.btn-primary-gold:hover,
 .btn-primary-cyan:hover,
 .btn-primary-purple:hover {
-  background: linear-gradient(135deg, #38BDF8 0%, #00F0FF 100%);
-  box-shadow: 0 8px 35px rgba(0, 240, 255, 0.75), 0 0 20px rgba(6, 182, 212, 0.5);
+  background: linear-gradient(135deg, #FDE047 0%, #FFB800 100%);
+  box-shadow: 0 8px 35px rgba(255, 184, 0, 0.75), 0 0 20px rgba(217, 119, 6, 0.5);
   transform: translateY(-3px) scale(1.02);
-  color: #030712;
+  color: #07080D;
 }
 
+.btn-primary-gold:active,
 .btn-primary-cyan:active,
 .btn-primary-purple:active {
   transform: translateY(-1px) scale(0.98);
 }
 
+.btn-secondary-purple,
 .btn-secondary-indigo,
 .btn-secondary-orange {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+  background: linear-gradient(135deg, #7C3AED 0%, #9333EA 100%);
   color: #FFFFFF;
   font-weight: 700;
   border-radius: 9999px;
-  box-shadow: 0 4px 25px rgba(99, 102, 241, 0.45);
+  box-shadow: 0 4px 25px rgba(139, 92, 246, 0.45);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  animation: pulse-glow-indigo 3.5s infinite ease-in-out 0.5s;
+  animation: pulse-glow-purple 3.5s infinite ease-in-out 0.5s;
 }
 
+.btn-secondary-purple::before,
 .btn-secondary-indigo::before,
 .btn-secondary-orange::before {
   content: "";
@@ -243,14 +268,16 @@
   pointer-events: none;
 }
 
+.btn-secondary-purple:hover,
 .btn-secondary-indigo:hover,
 .btn-secondary-orange:hover {
-  background: linear-gradient(135deg, #6366F1 0%, #818CF8 100%);
-  box-shadow: 0 8px 35px rgba(99, 102, 241, 0.75), 0 0 20px rgba(129, 140, 248, 0.5);
+  background: linear-gradient(135deg, #8B5CF6 0%, #A855F7 100%);
+  box-shadow: 0 8px 35px rgba(168, 85, 247, 0.75), 0 0 20px rgba(139, 92, 246, 0.5);
   transform: translateY(-3px) scale(1.02);
   color: #FFFFFF;
 }
 
+.btn-secondary-purple:active,
 .btn-secondary-indigo:active,
 .btn-secondary-orange:active {
   transform: translateY(-1px) scale(0.98);
@@ -261,21 +288,39 @@
   25%, 100% { left: 200%; }
 }
 
-@keyframes pulse-glow-cyan {
+@keyframes pulse-glow-gold {
   0%, 100% {
-    box-shadow: 0 4px 20px rgba(0, 240, 255, 0.35), 0 0 15px rgba(0, 240, 255, 0.15);
+    box-shadow: 0 4px 20px rgba(255, 184, 0, 0.35), 0 0 15px rgba(255, 184, 0, 0.15);
   }
   50% {
-    box-shadow: 0 8px 35px rgba(0, 240, 255, 0.7), 0 0 25px rgba(6, 182, 212, 0.4);
+    box-shadow: 0 8px 35px rgba(255, 184, 0, 0.7), 0 0 25px rgba(217, 119, 6, 0.4);
+  }
+}
+
+@keyframes pulse-glow-purple {
+  0%, 100% {
+    box-shadow: 0 4px 20px rgba(139, 92, 246, 0.35), 0 0 15px rgba(139, 92, 246, 0.15);
+  }
+  50% {
+    box-shadow: 0 8px 35px rgba(168, 85, 247, 0.7), 0 0 25px rgba(139, 92, 246, 0.4);
+  }
+}
+
+@keyframes pulse-glow-cyan {
+  0%, 100% {
+    box-shadow: 0 4px 20px rgba(255, 184, 0, 0.35), 0 0 15px rgba(255, 184, 0, 0.15);
+  }
+  50% {
+    box-shadow: 0 8px 35px rgba(255, 184, 0, 0.7), 0 0 25px rgba(217, 119, 6, 0.4);
   }
 }
 
 @keyframes pulse-glow-indigo {
   0%, 100% {
-    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35), 0 0 15px rgba(99, 102, 241, 0.15);
+    box-shadow: 0 4px 20px rgba(139, 92, 246, 0.35), 0 0 15px rgba(139, 92, 246, 0.15);
   }
   50% {
-    box-shadow: 0 8px 35px rgba(99, 102, 241, 0.7), 0 0 25px rgba(129, 140, 248, 0.4);
+    box-shadow: 0 8px 35px rgba(168, 85, 247, 0.7), 0 0 25px rgba(139, 92, 246, 0.4);
   }
 }
 
@@ -295,7 +340,7 @@
 
 .btn-outline-glass:hover {
   background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(0, 240, 255, 0.5);
+  border-color: rgba(255, 184, 0, 0.5);
   color: #FFFFFF;
   transform: translateY(-2px);
 }

@@ -5,43 +5,43 @@ import { Mail, MessageCircle, ArrowRight, Clock, Send, Sparkles } from "lucide-r
 
 export default function Contact() {
   return (
-    <main className="min-h-screen bg-[#030712] text-[#F8FAFC] pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-[1360px] mx-auto w-full relative z-10">
+    <main className="min-h-screen bg-[#07080D] text-[#F8FAFC] pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-[1360px] mx-auto w-full relative z-10">
       <div className="mx-auto mb-16 max-w-3xl text-center">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#00F0FF]/30 bg-[#00F0FF]/10 mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-[#00F0FF]" />
-          <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00F0FF]">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#FFB800]/30 bg-[#FFB800]/10 mb-6">
+          <Sparkles className="w-3.5 h-3.5 text-[#FFB800]" />
+          <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#FFB800]">
             Customer Care
           </span>
         </div>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight uppercase">
           <span className="text-white block sm:inline">Get in Touch with </span>
-          <span className="text-gradient-hero block sm:inline">NigmaTv Support</span>
+          <span className="text-gradient-hero block sm:inline">VIPSATV Support</span>
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg text-[#94A3B8] leading-relaxed">
-          We are here to assist with <Link href="/installation" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">device activation</Link>, playlist links, or subscription inquiries across our <Link href="/pricing" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">plans</Link>. Check our <Link href="/faq" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">FAQ</Link> for fast answers or connect with our dedicated support staff 24/7.
+          We are here to assist with <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">device activation</Link>, playlist links, or subscription inquiries across our <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">plans</Link>. Check our <Link href="/faq" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">FAQ</Link> for fast answers or connect with our dedicated support staff 24/7.
         </p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* Contact Info Sidebar */}
         <div className="lg:col-span-4 flex flex-col gap-6">
-          <div className="glass-card rounded-3xl p-8 flex flex-col items-center text-center group hover:border-[#00F0FF]/50 transition-all duration-300">
-            <div className="w-12 h-12 rounded-2xl bg-[#00F0FF]/15 border border-[#00F0FF]/30 flex items-center justify-center mb-4">
-              <Mail className="text-[#00F0FF] w-6 h-6" />
+          <div className="glass-card rounded-3xl p-8 flex flex-col items-center text-center group hover:border-[#FFB800]/50 transition-all duration-300">
+            <div className="w-12 h-12 rounded-2xl bg-[#FFB800]/15 border border-[#FFB800]/30 flex items-center justify-center mb-4">
+              <Mail className="text-[#FFB800] w-6 h-6" />
             </div>
             <h3 className="font-black text-xl text-white mb-2">
-              <Link href="/contact" className="hover:text-[#00F0FF] transition-colors">
+              <Link href="/contact" className="hover:text-[#FFB800] transition-colors">
                 Email Support
               </Link>
             </h3>
             <p className="text-xs sm:text-sm text-[#94A3B8] mb-4">For general inquiries and billing support.</p>
             <a
-              className="text-[#00F0FF] font-bold hover:text-white transition-colors text-sm"
-              href="mailto:support@nigmatv.stream"
+              className="text-[#FFB800] font-bold hover:text-white transition-colors text-sm"
+              href="mailto:support@vipsatv.pro"
             >
-              support@nigmatv.stream
+              support@vipsatv.pro
             </a>
           </div>
 
@@ -58,8 +58,8 @@ export default function Contact() {
               Fastest way to reach us for real-time activation assistance.
             </p>
             <a
-              className="btn-primary-cyan px-6 py-2.5 text-xs font-black uppercase tracking-wider flex items-center gap-2"
-              href="https://wa.me/447882781998?text=Hello,%20I%20need%20support%20for%20NigmaTv."
+              className="btn-primary-gold px-6 py-2.5 text-xs font-black uppercase tracking-wider flex items-center gap-2"
+              href="https://wa.me/447882781998?text=Hello,%20I%20need%20support%20for%20VIPSATV."
               target="_blank"
               rel="noreferrer"
             >
@@ -68,11 +68,11 @@ export default function Contact() {
           </div>
 
           <div className="glass-card rounded-3xl p-8 flex flex-col items-center text-center group">
-            <div className="w-12 h-12 rounded-2xl bg-[#00F0FF]/15 border border-[#00F0FF]/30 flex items-center justify-center mb-4">
-              <Clock className="text-[#00F0FF] w-6 h-6" />
+            <div className="w-12 h-12 rounded-2xl bg-[#FFB800]/15 border border-[#FFB800]/30 flex items-center justify-center mb-4">
+              <Clock className="text-[#FFB800] w-6 h-6" />
             </div>
             <h3 className="font-black text-xl text-white mb-2">
-              <Link href="/faq" className="hover:text-[#00F0FF] transition-colors">
+              <Link href="/faq" className="hover:text-[#FFB800] transition-colors">
                 Response Time
               </Link>
             </h3>
@@ -84,9 +84,9 @@ export default function Contact() {
 
         {/* Contact Form */}
         <div className="lg:col-span-8">
-          <div className="glass-card rounded-3xl p-8 sm:p-12 h-full border-[#00F0FF]/30">
+          <div className="glass-card rounded-3xl p-8 sm:p-12 h-full border-[#FFB800]/30">
             <h2 className="text-2xl font-black text-white uppercase tracking-wide mb-8 border-b border-white/[0.08] pb-6">
-              Send a <Link href="/contact" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">Message to NigmaTv</Link>
+              Send a <Link href="/contact" className="text-white hover:text-[#FFB800] underline decoration-[#FFB800]/50 underline-offset-4 transition-colors">Message to VIPSATV</Link>
             </h2>
             <form className="flex flex-col gap-6" onSubmit={(e) => e.preventDefault()}>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -95,7 +95,7 @@ export default function Contact() {
                     Name
                   </label>
                   <input
-                    className="bg-white/[0.04] border border-white/[0.1] focus:border-[#00F0FF] focus:ring-1 focus:ring-[#00F0FF] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
+                    className="bg-white/[0.04] border border-white/[0.1] focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
                     id="name"
                     name="name"
                     placeholder="Your Name"
@@ -107,7 +107,7 @@ export default function Contact() {
                     Email Address
                   </label>
                   <input
-                    className="bg-white/[0.04] border border-white/[0.1] focus:border-[#00F0FF] focus:ring-1 focus:ring-[#00F0FF] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
+                    className="bg-white/[0.04] border border-white/[0.1] focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
                     id="email"
                     name="email"
                     placeholder="you@email.com"
@@ -121,7 +121,7 @@ export default function Contact() {
                   Subject
                 </label>
                 <input
-                  className="bg-white/[0.04] border border-white/[0.1] focus:border-[#00F0FF] focus:ring-1 focus:ring-[#00F0FF] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
+                  className="bg-white/[0.04] border border-white/[0.1] focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all text-sm font-medium"
                   id="subject"
                   name="subject"
                   placeholder="How can we help?"
@@ -134,7 +134,7 @@ export default function Contact() {
                   Message
                 </label>
                 <textarea
-                  className="bg-white/[0.04] border border-white/[0.1] focus:border-[#00F0FF] focus:ring-1 focus:ring-[#00F0FF] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all resize-none text-sm font-medium"
+                  className="bg-white/[0.04] border border-white/[0.1] focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] rounded-2xl px-5 py-3.5 text-white placeholder:text-[#64748B] focus:outline-none transition-all resize-none text-sm font-medium"
                   id="message"
                   name="message"
                   placeholder="Describe your issue or question in detail..."
@@ -144,7 +144,7 @@ export default function Contact() {
 
               <div className="mt-2 flex justify-end">
                 <button
-                  className="btn-primary-cyan px-9 py-3.5 text-xs font-black tracking-wider uppercase flex items-center gap-2 group shadow-lg"
+                  className="btn-primary-gold px-9 py-3.5 text-xs font-black tracking-wider uppercase flex items-center gap-2 group shadow-lg"
                   type="submit"
                 >
                   <span>Send Message</span>

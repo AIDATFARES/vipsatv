@@ -4,7 +4,7 @@ import Link from "next/link";
 const stats = [
   {
     title: "Extensive Channel Selection",
-    subtitle: "22,000+ Live Channels",
+    subtitle: "25,000+ Live Channels",
     href: "/channels",
     detail: (
       <>
@@ -15,8 +15,8 @@ const stats = [
       </>
     ),
     icon: Tv,
-    accent: "#00F0FF",
-    glow: "rgba(0, 240, 255, 0.25)",
+    accent: "#FFB800",
+    glow: "rgba(255, 184, 0, 0.25)",
   },
   {
     title: "Curated VOD Library",
@@ -31,8 +31,8 @@ const stats = [
       </>
     ),
     icon: Film,
-    accent: "#818CF8",
-    glow: "rgba(129, 140, 248, 0.25)",
+    accent: "#C084FC",
+    glow: "rgba(168, 85, 247, 0.25)",
   },
   {
     title: "Multi-Device Support",
@@ -47,11 +47,11 @@ const stats = [
       </>
     ),
     icon: MonitorSmartphone,
-    accent: "#38BDF8",
-    glow: "rgba(56, 189, 248, 0.25)",
+    accent: "#FBBF24",
+    glow: "rgba(251, 191, 36, 0.25)",
   },
   {
-    title: "24/7 Customer Assistance",
+    title: "24/7 VIP Customer Support",
     subtitle: "Instant Human Support",
     href: "/contact",
     detail: (
@@ -78,10 +78,10 @@ export default function StatsSection() {
             return (
               <div
                 key={stat.title}
-                className="group relative p-7 rounded-2xl glass-card hover:border-[#00F0FF]/40 transition-all duration-300"
+                className="group relative p-7 rounded-2xl glass-card hover:border-[#FFB800]/40 transition-all duration-300"
               >
                 <div 
-                  className="w-12 h-12 rounded-xl bg-[#0B132B] border border-white/[0.08] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
+                  className="w-12 h-12 rounded-xl bg-[#0D0F18] border border-white/[0.08] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
                   style={{ boxShadow: `0 0 20px ${stat.glow}` }}
                 >
                   <Icon className="w-6 h-6" style={{ color: stat.accent }} />

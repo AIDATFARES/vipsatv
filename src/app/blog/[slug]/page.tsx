@@ -19,14 +19,25 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = blogPosts.find((p) => p.slug === resolvedParams.slug);
 
   if (!post) {
-    return { title: 'Post Not Found | NigmaTv' };
+    return { title: 'Post Not Found | VIPSATV™' };
   }
 
+  const baseTitle = post.metaTitle || post.title;
+  const cleanTitle = baseTitle.replace(/NigmaTv/gi, 'VIPSATV');
+  const title = cleanTitle.includes('VIPSATV') ? cleanTitle : `${cleanTitle} | VIPSATV™`;
+  const description = (post.metaDescription || post.excerpt).replace(/NigmaTv/gi, 'VIPSATV');
+
   return {
-    title: post.metaTitle || post.title,
-    description: post.metaDescription || post.excerpt,
+    title,
+    description,
     alternates: {
       canonical: `/blog/${post.slug}`,
+    },
+    openGraph: {
+      title,
+      description,
+      url: `https://www.vipsatv.pro/blog/${post.slug}`,
+      siteName: "VIPSATV",
     },
   };
 }
@@ -65,7 +76,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     notFound();
   }
 
-  const { beforeFaq, faqs, afterFaq } = parseArticleContent(post.content);
+  const sanitizedContent = post.content.replace(/NigmaTv/g, 'VIPSATV');
+  const { beforeFaq, faqs, afterFaq } = parseArticleContent(sanitizedContent);
 
   const faqJsonLd = faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -84,7 +96,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     h2: (props: any) => <h2 className="text-2xl font-black mt-12 mb-6 text-white uppercase tracking-tight" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    h3: (props: any) => <h3 className="text-xl font-black mt-8 mb-4 text-[#00F0FF] tracking-wide" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
+    h3: (props: any) => <h3 className="text-xl font-black mt-8 mb-4 text-[#FFB800] tracking-wide" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     p: (props: any) => <p className="mb-6 leading-relaxed text-[#94A3B8]" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -92,9 +104,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     ol: (props: any) => <ol className="list-decimal pl-6 mb-6 space-y-2 text-[#94A3B8]" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    a: (props: any) => <a className="text-[#00F0FF] hover:text-white underline underline-offset-2 font-semibold transition-colors" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
+    a: (props: any) => <a className="text-[#FFB800] hover:text-white underline underline-offset-2 font-semibold transition-colors" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    blockquote: (props: any) => <blockquote className="border-l-4 border-[#00F0FF] pl-4 py-2 mb-6 italic bg-white/[0.03] rounded-r text-[#94A3B8]" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
+    blockquote: (props: any) => <blockquote className="border-l-4 border-[#FFB800] pl-4 py-2 mb-6 italic bg-white/[0.03] rounded-r text-[#94A3B8]" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     table: (props: any) => <div className="overflow-x-auto mb-8"><table className="w-full text-left border-collapse glass-card rounded-xl" {...Object.fromEntries(Object.entries(props).filter(([k]) => k !== 'node'))} /></div>,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -113,7 +125,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   };
 
   return (
-    <main className="min-h-screen bg-[#030712] text-[#F8FAFC] pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-[1024px] mx-auto w-full relative z-10">
+    <main className="min-h-screen bg-[#07080D] text-[#F8FAFC] pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-[1024px] mx-auto w-full relative z-10">
       {faqJsonLd && (
         <script
           type="application/ld+json"
@@ -121,28 +133,28 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         />
       )}
 
-      <Link href="/blog" className="inline-flex items-center text-[#00F0FF] hover:text-white mb-8 transition-colors group font-bold tracking-wider uppercase text-xs">
+      <Link href="/blog" className="inline-flex items-center text-[#FFB800] hover:text-white mb-8 transition-colors group font-bold tracking-wider uppercase text-xs">
         <ArrowLeft className="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" />
         Back to Blog
       </Link>
 
       <article className="glass-card rounded-3xl p-6 sm:p-10 md:p-12 border-white/[0.08]">
         <header className="mb-10 text-center">
-          <span className="inline-block px-3 py-1 bg-[#00F0FF]/15 text-[#00F0FF] rounded-full text-[11px] font-bold tracking-widest uppercase mb-6 w-max border border-[#00F0FF]/30">
+          <span className="inline-block px-3 py-1 bg-[#FFB800]/15 text-[#FFB800] rounded-full text-[11px] font-bold tracking-widest uppercase mb-6 w-max border border-[#FFB800]/30">
             {post.category}
           </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-6 leading-tight">
-            {post.title}
+            {post.title.replace(/NigmaTv/g, 'VIPSATV')}
           </h1>
           <div className="flex items-center justify-center gap-4 text-[#64748B] font-bold uppercase tracking-wider text-xs">
             <span>{post.date}</span>
             <span>•</span>
-            <span>{post.author || "NigmaTv Team"}</span>
+            <span>{(post.author || "VIPSATV Team").replace(/NigmaTv/g, 'VIPSATV')}</span>
           </div>
         </header>
 
         {(post.coverImage || post.image) && (
-          <div className="mb-12 rounded-2xl overflow-hidden relative w-full h-[280px] sm:h-[450px] bg-[#0B132B]">
+          <div className="mb-12 rounded-2xl overflow-hidden relative w-full h-[280px] sm:h-[450px] bg-[#0D0F18]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={post.coverImage || post.image}
@@ -167,7 +179,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           {faqs.length > 0 && (
             <div className="mt-12 mb-8">
               <h2 className="text-2xl font-black mb-6 text-white uppercase tracking-tight">
-                <Link href="/faq" className="hover:text-[#00F0FF] transition-colors">
+                <Link href="/faq" className="hover:text-[#FFB800] transition-colors">
                   Frequently Asked Questions
                 </Link>
               </h2>
@@ -192,15 +204,15 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         return (
           <section className="mt-20 pt-12 border-t border-white/[0.08]">
             <h2 className="text-2xl font-black text-white uppercase tracking-tight mb-8">
-              <Link href="/blog" className="hover:text-[#00F0FF] transition-colors">
+              <Link href="/blog" className="hover:text-[#FFB800] transition-colors">
                 Related Articles
               </Link>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {relatedPosts.map((relPost) => (
                 <Link href={`/blog/${relPost.slug}`} key={relPost.id}>
-                  <article className="glass-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:border-[#00F0FF]/50 hover:-translate-y-1 transition-all duration-300 h-full">
-                    <div className="h-40 relative overflow-hidden shrink-0 bg-[#0B132B]">
+                  <article className="glass-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:border-[#FFB800]/50 hover:-translate-y-1 transition-all duration-300 h-full">
+                    <div className="h-40 relative overflow-hidden shrink-0 bg-[#0D0F18]">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
@@ -209,9 +221,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                       />
                     </div>
                     <div className="p-5 flex flex-col flex-grow">
-                      <span className="text-[10px] text-[#00F0FF] font-bold tracking-widest uppercase mb-2">{relPost.category}</span>
-                      <h3 className="text-sm font-bold text-white mb-2 line-clamp-2 group-hover:text-[#00F0FF] transition-colors leading-snug">
-                        {relPost.title}
+                      <span className="text-[10px] text-[#FFB800] font-bold tracking-widest uppercase mb-2">{relPost.category}</span>
+                      <h3 className="text-sm font-bold text-white mb-2 line-clamp-2 group-hover:text-[#FFB800] transition-colors leading-snug">
+                        {relPost.title.replace(/NigmaTv/g, 'VIPSATV')}
                       </h3>
                       <p className="text-[10px] text-[#64748B] font-semibold tracking-wider uppercase mt-auto">
                         {relPost.date}

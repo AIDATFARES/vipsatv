@@ -56,7 +56,7 @@ const planFeatures = [
   "Custom channel group selection",
   "Pay as you grow model",
   "Credits never expire",
-  "24/7 dedicated support",
+  "24/7 dedicated VIP support",
   "Sub-reseller account management",
 ];
 
@@ -68,7 +68,7 @@ const advantages = [
     description: (
       <>
         Your clients can connect using any device: Smart TVs, Android boxes, Firestick, Apple TV, iOS, and PC using our{" "}
-        <Link href="/installation" className="text-white/90 underline hover:text-[#00F0FF]">
+        <Link href="/installation" className="text-white/90 underline hover:text-[#FFB800]">
           setup guides
         </Link>.
       </>
@@ -81,7 +81,7 @@ const advantages = [
     description: (
       <>
         Reliable streaming infrastructure equipped with anti-freeze routing technology across all{" "}
-        <Link href="/channels" className="text-white/90 underline hover:text-[#00F0FF]">
+        <Link href="/channels" className="text-white/90 underline hover:text-[#FFB800]">
           live channels
         </Link>.
       </>
@@ -94,7 +94,7 @@ const advantages = [
     description: (
       <>
         Our technical team is available 24/7 on WhatsApp to assist with reseller queries via our{" "}
-        <Link href="/contact" className="text-white/90 underline hover:text-[#00F0FF]">
+        <Link href="/contact" className="text-white/90 underline hover:text-[#FFB800]">
           help desk
         </Link>.
       </>
@@ -107,7 +107,7 @@ const advantages = [
     description: (
       <>
         Manage customer accounts, extend lines, create test accounts, and set up sub-reseller balances with ease and see{" "}
-        <Link href="/how-it-works" className="text-white/90 underline hover:text-[#00F0FF]">
+        <Link href="/how-it-works" className="text-white/90 underline hover:text-[#FFB800]">
           how it works
         </Link>.
       </>
@@ -119,7 +119,7 @@ const resellerFaqs = [
   {
     question: "DOES THE RESELLER PANEL EXPIRE?",
     answer:
-      "No. Your NigmaTv reseller management panel remains active permanently, and your purchased credit balance does not expire.",
+      "No. Your VIPSATV reseller management panel remains active permanently, and your purchased credit balance does not expire.",
   },
   {
     question: "CAN I RENEW A CLIENT SUBSCRIPTION?",
@@ -152,8 +152,8 @@ export default function ResellerPageContent() {
 
   const handleOrderPanel = (plan?: CreditPlan) => {
     const message = plan
-      ? `Hello! I would like to order the NigmaTv Reseller Panel with ${plan.credits} Credits for $${plan.price}.`
-      : `Hello! I am interested in becoming a NigmaTv Reseller and would like to request panel access.`;
+      ? `Hello! I would like to order the VIPSATV Reseller Panel with ${plan.credits} Credits for $${plan.price}.`
+      : `Hello! I am interested in becoming a VIPSATV Reseller and would like to request panel access.`;
     window.open(
       `https://wa.me/447882781998?text=${encodeURIComponent(message)}`,
       "_blank",
@@ -162,28 +162,28 @@ export default function ResellerPageContent() {
   };
 
   return (
-    <div className="relative overflow-hidden bg-[#030712] text-[#F8FAFC] py-20 sm:py-28">
+    <div className="relative overflow-hidden bg-[#07080D] text-[#F8FAFC] py-20 sm:py-28">
       {/* Background Glow */}
-      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[800px] h-[400px] glow-cyan blur-[160px] pointer-events-none rounded-full opacity-25" />
+      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[800px] h-[400px] glow-gold blur-[160px] pointer-events-none rounded-full opacity-25" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <header className="relative mx-auto max-w-4xl text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#00F0FF]/30 bg-[#00F0FF]/10 mb-6">
-            <Sparkles className="w-3.5 h-3.5 text-[#00F0FF]" />
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00F0FF]">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#FFB800]/30 bg-[#FFB800]/10 mb-6">
+            <Sparkles className="w-3.5 h-3.5 text-[#FFB800]" />
+            <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#FFB800]">
               Reseller Program
             </span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight uppercase">
-            <span className="text-white block sm:inline">NigmaTv </span>
+            <span className="text-white block sm:inline">VIPSATV </span>
             <span className="text-gradient-hero block sm:inline">Reseller Program</span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg text-[#94A3B8] leading-relaxed">
-            Start your own branded IPTV business with NigmaTv. High-capacity streaming infrastructure, flexible credit tiers, and comprehensive panel management. Check our <Link href="/channels" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">channel inventory</Link> or standard <Link href="/pricing" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">retail plans</Link>.
+            Start your own branded IPTV business with VIPSATV. High-capacity streaming infrastructure, flexible credit tiers, and comprehensive panel management. Check our <Link href="/channels" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">channel inventory</Link> or standard <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">retail plans</Link>.
           </p>
         </header>
 
@@ -198,9 +198,9 @@ export default function ResellerPageContent() {
                 key={plan.id}
                 className={`relative flex flex-col rounded-3xl p-6 sm:p-7 transition-all duration-300 ${
                   isFeatured
-                    ? "glass-card-featured border-[#00F0FF] md:-translate-y-2 shadow-[0_0_35px_rgba(0,240,255,0.2)]"
+                    ? "glass-card-featured border-[#FFB800] md:-translate-y-2 shadow-[0_0_35px_rgba(255,184,0,0.25)]"
                     : isValue
-                    ? "glass-card border-[#6366F1]/50 shadow-[0_0_25px_rgba(99,102,241,0.2)]"
+                    ? "glass-card border-[#A855F7]/50 shadow-[0_0_25px_rgba(168,85,247,0.2)]"
                     : "glass-card"
                 }`}
               >
@@ -210,8 +210,8 @@ export default function ResellerPageContent() {
                     <span
                       className={`px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider text-white shadow-md ${
                         isFeatured
-                          ? "bg-gradient-to-r from-[#00F0FF] to-[#0891B2] text-[#030712] font-black"
-                          : "bg-gradient-to-r from-[#4F46E5] to-[#6366F1]"
+                          ? "bg-gradient-to-r from-[#FFB800] to-[#D97706] text-[#07080D] font-black"
+                          : "bg-gradient-to-r from-[#7C3AED] to-[#A855F7]"
                       }`}
                     >
                       {isFeatured ? "MOST POPULAR" : "BEST VALUE"}
@@ -221,7 +221,7 @@ export default function ResellerPageContent() {
 
                 <div className="text-center pt-2 pb-5 border-b border-white/[0.08]">
                   <h3 className="text-xl font-black text-white tracking-wide uppercase mb-1">
-                    <Link href="/reseller" className="hover:text-[#00F0FF] transition-colors">
+                    <Link href="/reseller" className="hover:text-[#FFB800] transition-colors">
                       {plan.credits} CREDITS
                     </Link>
                   </h3>
@@ -239,7 +239,7 @@ export default function ResellerPageContent() {
                 <ul className="py-6 space-y-3 flex-grow text-left">
                   {planFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-xs text-white/85">
-                      <Check className="w-4 h-4 shrink-0 text-[#00F0FF] mt-0.5" />
+                      <Check className="w-4 h-4 shrink-0 text-[#FFB800] mt-0.5" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -251,10 +251,10 @@ export default function ResellerPageContent() {
                     onClick={() => handleOrderPanel(plan)}
                     className={`w-full py-3.5 rounded-full text-xs font-black uppercase tracking-wider transition-all duration-300 shadow-md ${
                       isFeatured
-                        ? "btn-primary-cyan hover:scale-105"
+                        ? "btn-primary-gold hover:scale-105"
                         : isValue
-                        ? "btn-secondary-indigo hover:scale-105"
-                        : "btn-outline-glass hover:border-[#00F0FF]/50 hover:bg-[#00F0FF]/10 text-white"
+                        ? "btn-secondary-purple hover:scale-105"
+                        : "btn-outline-glass hover:border-[#FFB800]/50 hover:bg-[#FFB800]/10 text-white"
                     }`}
                   >
                     Order Panel
@@ -269,7 +269,7 @@ export default function ResellerPageContent() {
         <div className="mt-20 pt-16 border-t border-white/[0.08]">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl font-black text-white uppercase tracking-tight mb-4">
-              NigmaTv Reseller <Link href="/reseller" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">Platform Advantages</Link>
+              VIPSATV Reseller <Link href="/reseller" className="text-white hover:text-[#FFB800] underline decoration-[#FFB800]/50 underline-offset-4 transition-colors">Platform Advantages</Link>
             </h2>
             <p className="text-[#94A3B8] text-sm sm:text-base">
               Everything you need to operate and grow an independent IPTV streaming business, backed by our <Link href="/contact" className="text-white/90 hover:underline">dedicated technical support</Link>.
@@ -281,12 +281,12 @@ export default function ResellerPageContent() {
               const Icon = adv.icon;
               return (
                 <div key={adv.title} className="p-7 rounded-3xl glass-card flex items-start gap-5">
-                  <div className="w-12 h-12 rounded-2xl bg-[#00F0FF]/10 border border-[#00F0FF]/30 flex items-center justify-center shrink-0">
-                    <Icon className="w-6 h-6 text-[#00F0FF]" />
+                  <div className="w-12 h-12 rounded-2xl bg-[#FFB800]/10 border border-[#FFB800]/30 flex items-center justify-center shrink-0">
+                    <Icon className="w-6 h-6 text-[#FFB800]" />
                   </div>
                   <div>
                     <h3 className="text-base font-black text-white tracking-wide uppercase mb-2">
-                      <Link href={adv.href} className="hover:text-[#00F0FF] transition-colors">
+                      <Link href={adv.href} className="hover:text-[#FFB800] transition-colors">
                         {adv.title}
                       </Link>
                     </h3>
@@ -304,7 +304,7 @@ export default function ResellerPageContent() {
         <div className="mt-24 max-w-3xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
-              NigmaTv Reseller <Link href="/faq" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">Questions &amp; Answers</Link>
+              VIPSATV Reseller <Link href="/faq" className="text-white hover:text-[#FFB800] underline decoration-[#FFB800]/50 underline-offset-4 transition-colors">Questions &amp; Answers</Link>
             </h2>
           </div>
 
@@ -319,7 +319,7 @@ export default function ResellerPageContent() {
                     className="w-full px-6 py-4 flex items-center justify-between gap-4 text-left cursor-pointer"
                   >
                     <span className="text-sm sm:text-base font-bold text-white">{item.question}</span>
-                    <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${isOpen ? "rotate-180 text-[#00F0FF]" : ""}`} />
+                    <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${isOpen ? "rotate-180 text-[#FFB800]" : ""}`} />
                   </button>
                   {isOpen && (
                     <div className="px-6 pb-5 text-sm text-[#94A3B8] leading-relaxed border-t border-white/[0.04]">

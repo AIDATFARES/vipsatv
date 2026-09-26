@@ -6,28 +6,28 @@ const categories = [
     name: "Sports",
     href: "/channels",
     icon: Trophy,
-    color: "from-[#00F0FF]/20 to-[#0891B2]/10 border-[#00F0FF]/30 text-[#00F0FF]",
+    color: "from-[#FFB800]/20 to-[#D97706]/10 border-[#FFB800]/30 text-[#FFB800]",
     description: "Live football, basketball, combat sports, motorsports & marquee pay-per-view events in 4K 60FPS.",
   },
   {
     name: "Movies",
     href: "/channels",
     icon: Film,
-    color: "from-[#6366F1]/20 to-[#4F46E5]/10 border-[#6366F1]/30 text-[#818CF8]",
+    color: "from-[#A855F7]/20 to-[#7C3AED]/10 border-[#A855F7]/30 text-[#C084FC]",
     description: "Blockbusters, timeless cinema classics, cinema releases & curated on-demand titles with subtitle support.",
   },
   {
     name: "Kids",
     href: "/channels",
     icon: Baby,
-    color: "from-[#38BDF8]/20 to-[#0284C7]/10 border-[#38BDF8]/30 text-[#38BDF8]",
+    color: "from-[#F59E0B]/20 to-[#B45309]/10 border-[#F59E0B]/30 text-[#FBBF24]",
     description: "Animated favorites, family programming, cartoon networks & educational broadcasts in multiple languages.",
   },
   {
     name: "News",
     href: "/channels",
     icon: Newspaper,
-    color: "from-[#F59E0B]/20 to-[#D97706]/10 border-[#F59E0B]/30 text-[#F59E0B]",
+    color: "from-[#F43F5E]/20 to-[#BE123C]/10 border-[#F43F5E]/30 text-[#F43F5E]",
     description: "Continuous global breaking news, national reports, financial coverage & live 24/7 global headlines.",
   },
   {
@@ -46,53 +46,54 @@ export default function CategorySection() {
         
         {/* Section Heading with Internal Link in H2 */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <span className="inline-block py-1 px-3.5 rounded-full border border-[#00F0FF]/20 bg-[#00F0FF]/5 text-xs font-extrabold uppercase tracking-[0.2em] text-[#00F0FF] mb-4">
-            NigmaTv Curated Channels
+          <span className="inline-block py-1 px-3.5 rounded-full border border-[#FFB800]/20 bg-[#FFB800]/5 text-xs font-extrabold uppercase tracking-[0.2em] text-[#FFB800] mb-4">
+            VIPSATV Curated Channels
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-            NigmaTv Entertainment For Everyone —{" "}
+            VIPSATV Entertainment For Everyone —{" "}
             <Link 
               href="/channels" 
-              className="text-gradient-hero hover:underline decoration-[#00F0FF]/50 transition-all inline-block"
+              className="text-gradient-hero hover:underline decoration-[#FFB800]/50 transition-all inline-block"
             >
               Browse Full Lineup
             </Link>
           </h2>
-          <p className="text-[#94A3B8] text-base sm:text-lg leading-relaxed">
-            Discover a wide variety of live streams and on-demand catalogs organized for the entire household. View our complete{" "}
-            <Link href="/channels" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 font-semibold transition-colors">
-              channel directory
+          <p className="text-[#94A3B8] text-base sm:text-lg">
+            Discover thousands of worldwide broadcasts, premier sports channels, and blockbuster cinema organized by category. Pair with our{" "}
+            <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 transition-colors">
+              IPTV subscriptions
             </Link>{" "}
-            or review our affordable{" "}
-            <Link href="/pricing" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 font-semibold transition-colors">
-              subscription packages
-            </Link>.
+            for full access.
           </p>
         </div>
 
-        {/* Categories Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-6">
-          {categories.map((cat) => {
-            const Icon = cat.icon;
+        {/* 5-Column Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+          {categories.map((category) => {
+            const Icon = category.icon;
             return (
               <Link
-                key={cat.name}
-                href={cat.href}
-                className="group relative flex flex-col p-6 rounded-2xl glass-card hover:border-[#00F0FF]/50 hover:shadow-[0_0_30px_rgba(0,240,255,0.2)] transition-all duration-300"
+                key={category.name}
+                href={category.href}
+                className="group relative flex flex-col p-6 rounded-2xl glass-card hover:border-[#FFB800]/50 hover:shadow-[0_0_30px_rgba(255,184,0,0.15)] transition-all duration-300"
               >
-                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${cat.color} border flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300`}>
+                {/* Icon wrapper */}
+                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${category.color} border flex items-center justify-center mb-5 group-hover:scale-110 transition-transform`}>
                   <Icon className="w-6 h-6" />
                 </div>
-                
-                {/* H3 with Internal Link */}
-                <h3 className="text-lg font-black text-white tracking-wide mb-2 group-hover:text-[#00F0FF] transition-colors flex items-center justify-between">
-                  <span>{cat.name}</span>
-                  <ArrowRight className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-[#00F0FF]" />
+
+                <h3 className="text-lg font-black text-white tracking-wide mb-2 group-hover:text-[#FFB800] transition-colors flex items-center justify-between">
+                  <span>{category.name}</span>
+                  <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-[#FFB800]" />
                 </h3>
-                
-                <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
-                  {cat.description}
+
+                <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed flex-grow">
+                  {category.description}
                 </p>
+
+                <div className="mt-4 pt-4 border-t border-white/[0.06] flex items-center gap-1.5 text-xs font-bold text-[#FFB800]">
+                  <span>Explore Channels</span>
+                </div>
               </Link>
             );
           })}

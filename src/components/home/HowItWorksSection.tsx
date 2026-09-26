@@ -18,9 +18,9 @@ export default function HowItWorksSection() {
         </>
       ),
       icon: CreditCard,
-      color: "from-[#00F0FF] to-[#0891B2]",
-      border: "border-[#00F0FF]/40",
-      accent: "#00F0FF",
+      color: "from-[#FFB800] to-[#D97706]",
+      border: "border-[#FFB800]/40",
+      accent: "#FFB800",
     },
     {
       num: "02",
@@ -37,9 +37,9 @@ export default function HowItWorksSection() {
         </>
       ),
       icon: MailCheck,
-      color: "from-[#38BDF8] to-[#6366F1]",
-      border: "border-[#38BDF8]/40",
-      accent: "#38BDF8",
+      color: "from-[#FBBF24] to-[#A855F7]",
+      border: "border-[#FBBF24]/40",
+      accent: "#FBBF24",
     },
     {
       num: "03",
@@ -56,9 +56,9 @@ export default function HowItWorksSection() {
         </>
       ),
       icon: PlayCircle,
-      color: "from-[#6366F1] to-[#4F46E5]",
-      border: "border-[#6366F1]/40",
-      accent: "#818CF8",
+      color: "from-[#A855F7] to-[#7C3AED]",
+      border: "border-[#A855F7]/40",
+      accent: "#C084FC",
     },
   ];
 
@@ -68,14 +68,14 @@ export default function HowItWorksSection() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-block py-1 px-3.5 rounded-full border border-[#00F0FF]/20 bg-[#00F0FF]/5 text-xs font-extrabold uppercase tracking-[0.2em] text-[#00F0FF] mb-4">
-            NigmaTv Quick Setup
+          <span className="inline-block py-1 px-3.5 rounded-full border border-[#FFB800]/20 bg-[#FFB800]/5 text-xs font-extrabold uppercase tracking-[0.2em] text-[#FFB800] mb-4">
+            VIPSATV Quick Setup
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-            How To Get Started With <Link href="/how-it-works" className="text-white hover:text-[#00F0FF] underline decoration-[#00F0FF]/50 underline-offset-4 transition-colors">NigmaTv</Link>
+            How To Get Started With <Link href="/how-it-works" className="text-white hover:text-[#FFB800] underline decoration-[#FFB800]/50 underline-offset-4 transition-colors">VIPSATV</Link>
           </h2>
           <p className="text-[#94A3B8] text-base sm:text-lg">
-            Follow three straightforward steps to unlock seamless television on all your <Link href="/installation" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">favorite devices</Link>. Learn more about our <Link href="/pricing" className="text-white/90 hover:text-[#00F0FF] underline decoration-[#00F0FF]/40 underline-offset-2 transition-colors">subscription options</Link>.
+            Follow three straightforward steps to unlock seamless television on all your <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">favorite devices</Link>. Learn more about our <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">subscription options</Link>.
           </p>
         </div>
 
@@ -83,25 +83,25 @@ export default function HowItWorksSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
           
           {/* Connector Line on Desktop */}
-          <div className="hidden md:block absolute top-1/2 left-[18%] right-[18%] -translate-y-1/2 h-[2px] bg-gradient-to-r from-[#00F0FF]/40 via-[#38BDF8]/40 to-[#6366F1]/40 z-0" />
+          <div className="hidden md:block absolute top-1/2 left-[18%] right-[18%] -translate-y-1/2 h-[2px] bg-gradient-to-r from-[#FFB800]/40 via-[#FBBF24]/40 to-[#A855F7]/40 z-0" />
 
           {steps.map((step) => {
             const Icon = step.icon;
             return (
               <div
                 key={step.num}
-                className="relative z-10 flex flex-col items-center text-center p-8 rounded-3xl glass-card hover:border-[#00F0FF]/50 hover:shadow-[0_0_35px_rgba(0,240,255,0.2)] transition-all duration-300"
+                className="relative z-10 flex flex-col items-center text-center p-8 rounded-3xl glass-card hover:border-[#FFB800]/50 hover:shadow-[0_0_35px_rgba(255,184,0,0.18)] transition-all duration-300"
               >
                 {/* Number Indicator Pill */}
                 <div className="mb-6 relative">
-                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${step.color} p-[1.5px] shadow-[0_0_25px_rgba(0,240,255,0.35)] flex items-center justify-center`}>
-                    <div className="w-full h-full bg-[#060B18] rounded-[14px] flex items-center justify-center">
+                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${step.color} p-[1.5px] shadow-[0_0_25px_rgba(255,184,0,0.35)] flex items-center justify-center`}>
+                    <div className="w-full h-full bg-[#0D0F18] rounded-[14px] flex items-center justify-center">
                       <Icon className="w-7 h-7" style={{ color: step.accent }} />
                     </div>
                   </div>
                   
                   {/* Floating Number Badge */}
-                  <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-md bg-[#030712] border border-white/20 text-[10px] font-black text-white tracking-wider">
+                  <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-md bg-[#07080D] border border-white/20 text-[10px] font-black text-white tracking-wider">
                     {step.num}
                   </span>
                 </div>

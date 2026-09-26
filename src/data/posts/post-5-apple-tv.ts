@@ -1,4 +1,4 @@
-import { BlogPost } from "../blog";
+﻿import { BlogPost } from "../blog";
 
 export const post5: BlogPost = {
   id: "5",
@@ -9,7 +9,7 @@ export const post5: BlogPost = {
   category: "Setup Guide",
   date: "2026-03-05",
   readTime: "26 min read",
-  author: "NigmaTv Apple TV Engineering Group",
+  author: "VIPSATV Apple TV Engineering Group",
   image: "/blog/setup-iptv-on-apple-tv.jpg",
   coverImage: "/blog/setup-iptv-on-apple-tv.jpg",
   metaTitle: "How to Watch IPTV on Apple TV 4K: Complete tvOS Setup Guide (2026)",
@@ -85,7 +85,7 @@ The official tvOS port of the popular cross-platform client:
 
 ### 3. UHF Player (Modern Design with iCloud Sync)
 A newer, highly acclaimed contender in the Apple ecosystem:
-- **Cross-Device iCloud Sync:** Adding your [**NigmaTv subscription**](/pricing) to UHF Player on your Apple TV automatically synchronizes your playlist, favorites, and watch history across your iPhone, iPad, and Mac via your Apple ID.
+- **Cross-Device iCloud Sync:** Adding your [**VIPSATV subscription**](/pricing) to UHF Player on your Apple TV automatically synchronizes your playlist, favorites, and watch history across your iPhone, iPad, and Mac via your Apple ID.
 - **Picture-in-Picture (PiP) Support:** Takes full advantage of native tvOS Picture-in-Picture, allowing you to monitor a live sports broadcast in the corner of your screen while navigating other apps.
 - **Modern SwiftUI Interface:** Clean, minimalist typography that conforms strictly to Apple's Human Interface Guidelines.
 
@@ -96,15 +96,15 @@ A veteran player application with a long history on iOS and tvOS:
 
 ---
 
-## 3. Step-by-Step Setup Walkthrough: Connecting Apple TV to NigmaTv
+## 3. Step-by-Step Setup Walkthrough: Connecting Apple TV to VIPSATV
 
 Connecting your Apple TV 4K to your active subscription using the industry-standard **Xtream Codes API** takes fewer than three minutes.
 
 \`\`\`
 +-------------------------------------------------------------+
 | Connection Parameters Required                              |
-| Account Name : NigmaTv                                      |
-| Server URL   : http://line.nigmatv.stream:8080             |
+| Account Name : VIPSATV                                      |
+| Server URL   : http://line.vipsatv.pro:8080             |
 | Username     : [Your Assigned Account Username]             |
 | Password     : [Your Assigned Account Password]             |
 +-------------------------------------------------------------+
@@ -121,8 +121,8 @@ Connecting your Apple TV 4K to your active subscription using the industry-stand
 2. On the initial welcome screen, select **"Add Playlist"** or **"Add Account"**.
 3. Choose **"Xtream Codes API"** (recommended over M3U URL for faster EPG loading and organized VOD categories).
 4. Enter your connection parameters:
-   - **Playlist Name:** Enter a recognizable title, such as \`NigmaTv\`.
-   - **Server URL:** Input the server address exactly as provided in your activation email (e.g., \`http://line.nigmatv.stream:8080\`). Ensure no extra spaces or trailing slashes are added.
+   - **Playlist Name:** Enter a recognizable title, such as \`VIPSATV\`.
+   - **Server URL:** Input the server address exactly as provided in your activation email (e.g., \`http://line.vipsatv.pro:8080\`). Ensure no extra spaces or trailing slashes are added.
    - **Username:** Enter your unique account username.
    - **Password:** Enter your unique account password.
 5. Select **Save**, **Connect**, or **Login**.
@@ -322,7 +322,7 @@ Yes. The Apple TV 4K features one of the most powerful mobile GPUs in existence 
 Setting your base format to 4K SDR prevents the Apple TV from artificially forcing standard dynamic range live TV channels into an oversaturated HDR color container. Combined with "Match Dynamic Range: ON", your TV displays accurate, natural colors on standard broadcasts while automatically activating HDR mode for genuine 4K HDR streams.
 
 ### Can I share my IPTV setup across my iPhone, iPad, and Apple TV?
-Yes. Player applications like UHF Player support iCloud synchronization. When you enter your [**NigmaTv subscription credentials**](/pricing) on your Apple TV, your playlist, channel favorites, and watch history automatically sync across all iOS, iPadOS, and macOS devices logged into your Apple ID.
+Yes. Player applications like UHF Player support iCloud synchronization. When you enter your [**VIPSATV subscription credentials**](/pricing) on your Apple TV, your playlist, channel favorites, and watch history automatically sync across all iOS, iPadOS, and macOS devices logged into your Apple ID.
 
 ### Why does my receiver display "PCM" instead of "Dolby Digital" on Apple TV?
 Apple TV internally decodes compressed Dolby audio tracks into uncompressed multi-channel Linear PCM (LPCM) before sending the signal over HDMI. Audio fidelity is mathematically identical to raw bitstreaming, preserving all 5.1 discrete surround sound channels.
@@ -334,7 +334,7 @@ With the release of tvOS 17, Apple introduced native third-party VPN app support
 Double-click the TV/Control Center button on your Siri Remote to open the tvOS App Switcher. Swipe left or right to locate the player app, and swipe up on the clickpad to force-close it.
 
 ### Can I record live television on Apple TV 4K?
-Because tvOS enforces strict application sandboxing and restricts direct writing to external USB storage drives, native live TV recording is limited on Apple TV compared to Android TV. However, services like NigmaTv include extensive **Catch-Up TV** functionality, allowing you to stream past broadcasts on demand directly from provider servers without needing local disk storage.
+Because tvOS enforces strict application sandboxing and restricts direct writing to external USB storage drives, native live TV recording is limited on Apple TV compared to Android TV. However, services like VIPSATV include extensive **Catch-Up TV** functionality, allowing you to stream past broadcasts on demand directly from provider servers without needing local disk storage.
 
 ### How does Apple TV's Enhance Dialogue feature work with live IPTV sports and movies?
 With tvOS 17 and tvOS 18, Apple introduced machine-learning-based **Enhance Dialogue** processing. Powered by the A15 Bionic's Neural Engine, Apple TV analyzes real-time audio channels, separates human speech frequencies from arena crowd noise or background movie explosions, and isolates spoken commentary cleanly. You can enable this by bringing up the audio menu during live playback and selecting **Enhance Dialogue**.
@@ -343,7 +343,7 @@ With tvOS 17 and tvOS 18, Apple introduced machine-learning-based **Enhance Dial
 The 128GB model includes a physical Gigabit Ethernet (RJ45) port and Thread networking radio, whereas the 64GB model is Wi-Fi only. For live IPTV streaming, the 128GB Wi-Fi + Ethernet model is strongly recommended because wired Ethernet provides unmatched network stability and zero packet jitter.
 
 ### Can I use Apple HomePod stereo pairs for wireless 5.1 IPTV audio?
-Yes. If you own two HomePod (2nd Gen) or HomePod mini speakers configured as a stereo pair, you can set them as the default audio output for your Apple TV 4K. Apple TV uses Wi-Fi Direct and computational beamforming to project virtual center-channel speech and wide stereo sound stages across your room. When streaming 5.1 live sports on NigmaTv, the HomePod pair automatically handles Dolby multi-channel downmixing with pristine acoustic clarity.
+Yes. If you own two HomePod (2nd Gen) or HomePod mini speakers configured as a stereo pair, you can set them as the default audio output for your Apple TV 4K. Apple TV uses Wi-Fi Direct and computational beamforming to project virtual center-channel speech and wide stereo sound stages across your room. When streaming 5.1 live sports on VIPSATV, the HomePod pair automatically handles Dolby multi-channel downmixing with pristine acoustic clarity.
 
 ### How does Picture-in-Picture (PiP) work with live IPTV streams on tvOS 18?
 Applications supporting native AVKit frameworks (such as UHF Player and modern builds of iPlayTV) allow you to shrink the active live television broadcast into a floating Picture-in-Picture thumbnail window. You can navigate the tvOS home screen, check sports scores, or open other utility apps while the game continues playing smoothly in the bottom corner with hardware-accelerated video decoding.
@@ -359,5 +359,5 @@ The Apple TV 4K represents the gold standard in modern living room entertainment
 
 By installing a refined, Metal-accelerated player like **iPlayTV** or **UHF Player**, calibrating tvOS to **4K SDR with Match Content enabled**, and connecting via **Cat6 Gigabit Ethernet**, you achieve a television experience characterized by instantaneous channel navigation, fluid 60 FPS motion, and pristine color fidelity.
 
-Discover how enterprise-grade server infrastructure complements Apple's flagship hardware. Explore our [**NigmaTv subscription plans**](/pricing), browse our extensive [**live channel directory**](/channels), or reach out to our dedicated 24/7 [**support team**](/contact) to begin enjoying premium television on your Apple TV today.`
+Discover how enterprise-grade server infrastructure complements Apple's flagship hardware. Explore our [**VIPSATV subscription plans**](/pricing), browse our extensive [**live channel directory**](/channels), or reach out to our dedicated 24/7 [**support team**](/contact) to begin enjoying premium television on your Apple TV today.`
 };
