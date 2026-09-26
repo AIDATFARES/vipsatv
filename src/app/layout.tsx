@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
     description:
       "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
