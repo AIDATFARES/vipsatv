@@ -23,9 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   const baseTitle = post.metaTitle || post.title;
-  const cleanTitle = baseTitle.replace(/NigmaTv/gi, 'VIPSATV');
-  const title = cleanTitle.includes('VIPSATV') ? cleanTitle : `${cleanTitle} | VIPSATV™`;
-  const description = (post.metaDescription || post.excerpt).replace(/NigmaTv/gi, 'VIPSATV');
+  const title = baseTitle.includes('VIPSATV') ? baseTitle : `${baseTitle} | VIPSATV™`;
+  const description = post.metaDescription || post.excerpt;
 
   return {
     title,
@@ -76,8 +75,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     notFound();
   }
 
-  const sanitizedContent = post.content.replace(/NigmaTv/g, 'VIPSATV');
-  const { beforeFaq, faqs, afterFaq } = parseArticleContent(sanitizedContent);
+  const { beforeFaq, faqs, afterFaq } = parseArticleContent(post.content);
 
   const faqJsonLd = faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -144,12 +142,12 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             {post.category}
           </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-6 leading-tight">
-            {post.title.replace(/NigmaTv/g, 'VIPSATV')}
+            {post.title}
           </h1>
           <div className="flex items-center justify-center gap-4 text-[#64748B] font-bold uppercase tracking-wider text-xs">
             <span>{post.date}</span>
             <span>•</span>
-            <span>{(post.author || "VIPSATV Team").replace(/NigmaTv/g, 'VIPSATV')}</span>
+            <span>{post.author || "VIPSATV Technical Team"}</span>
           </div>
         </header>
 
@@ -223,7 +221,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                     <div className="p-5 flex flex-col flex-grow">
                       <span className="text-[10px] text-[#FFB800] font-bold tracking-widest uppercase mb-2">{relPost.category}</span>
                       <h3 className="text-sm font-bold text-white mb-2 line-clamp-2 group-hover:text-[#FFB800] transition-colors leading-snug">
-                        {relPost.title.replace(/NigmaTv/g, 'VIPSATV')}
+                        {relPost.title}
                       </h3>
                       <p className="text-[10px] text-[#64748B] font-semibold tracking-wider uppercase mt-auto">
                         {relPost.date}
