@@ -1,6 +1,6 @@
-# NigmaTv - Next-Gen 4K IPTV Streaming
+# VIPSATV - Ultra-Premium 4K IPTV Streaming
 
-Production web application for **NigmaTv** (`https://www.nigmatv.stream/`).
+Production web application for **VIPSATV** (`https://www.vipsatv.pro/`).
 
 ## Getting Started
 

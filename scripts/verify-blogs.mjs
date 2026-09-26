@@ -14,7 +14,7 @@ const postFiles = [
 ];
 
 console.log("================================================================================");
-console.log("                    NIGMATV BLOG REWRITE & UPGRADE VERIFICATION                 ");
+console.log("                    VIPSATV BLOG REWRITE & UPGRADE VERIFICATION                 ");
 console.log("================================================================================");
 
 let totalWords = 0;
@@ -35,7 +35,7 @@ postFiles.forEach((file, index) => {
 
   // Content body
   const bodyStart = content.indexOf("content: `") + 10;
-  const bodyEnd = content.lastIndexOf("`\n};");
+  const bodyEnd = content.lastIndexOf("`");
   const body = content.substring(bodyStart, bodyEnd);
 
   const wordCount = body.split(/\s+/).length;
@@ -52,7 +52,7 @@ postFiles.forEach((file, index) => {
   const internalLinks = (body.match(/\]\(\/[^)]+\)/g) || []).map(l => l.slice(2, -1));
 
   // Brand mentions
-  const brandMentions = (body.match(/NigmaTv/gi) || []).length;
+  const brandMentions = (body.match(/VIPSATV/gi) || []).length;
 
   const passed = wordCount >= 4000 && imageExists && inlineImgs === 0;
   if (!passed) allPass = false;
@@ -62,7 +62,7 @@ postFiles.forEach((file, index) => {
   console.log(`  Word Count      : ${wordCount.toLocaleString()} words [${wordCount >= 4000 ? "PASS >= 4000" : "FAIL < 4000"}]`);
   console.log(`  Featured Image  : ${image} [${imageExists ? "EXISTS ON DISK" : "MISSING"}]`);
   console.log(`  Inline Images   : ${inlineImgs} [${inlineImgs === 0 ? "NONE (PASS)" : "FAIL"}]`);
-  console.log(`  Brand Mentions  : ${brandMentions} mentions of NigmaTv`);
+  console.log(`  Brand Mentions  : ${brandMentions} mentions of VIPSATV`);
   console.log(`  Internal Links  : ${[...new Set(internalLinks)].join(", ")}`);
 });
 
