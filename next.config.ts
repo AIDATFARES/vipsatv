@@ -18,6 +18,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Home page moved: the root sends its strength to /iptv-subscription with a real 301
+      { source: '/', destination: '/iptv-subscription', statusCode: 301 },
+
       // Article 1: Buying Guide
       { source: '/blog/how-to-choose-the-best-iptv-service-2026', destination: '/blog/how-to-choose-best-iptv-service', permanent: true },
       { source: '/blog/best-iptv-service-buying-guide', destination: '/blog/how-to-choose-best-iptv-service', permanent: true },

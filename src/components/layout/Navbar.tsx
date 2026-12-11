@@ -18,7 +18,7 @@ export default function Navbar() {
   }, []);
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (pathname === "/") {
+    if (pathname === "/iptv-subscription") {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -28,7 +28,7 @@ export default function Navbar() {
   };
 
   const navLinks = [
-    { label: "Home", href: "/" },
+    { label: "Home", href: "/iptv-subscription" },
     { label: "Pricing", href: "/pricing" },
     { label: "Channel List", href: "/channels" },
     { label: "Tutorials", href: "/installation" },
@@ -48,15 +48,15 @@ export default function Navbar() {
       <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         
         {/* Left: Brand Logo */}
-        <Link href="/" onClick={handleLogoClick} className="flex items-center shrink-0 z-20">
+        <Link href="/iptv-subscription" onClick={handleLogoClick} className="flex items-center shrink-0 z-20">
           <BrandLogo />
         </Link>
 
         {/* Center: Desktop Navigation Links */}
         <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 px-3 py-1.5 rounded-full border border-white/[0.08] bg-[#131726]/65 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.3)]">
           {navLinks.map((link) => {
-            const isActive = link.href === "/" 
-              ? pathname === "/" 
+            const isActive = link.href === "/iptv-subscription" 
+              ? pathname === "/iptv-subscription" 
               : pathname.startsWith(link.href);
 
             return (
@@ -103,7 +103,7 @@ export default function Navbar() {
         <div className="lg:hidden bg-[#0A0D18]/98 backdrop-blur-2xl border-b border-white/[0.08] px-6 py-6 space-y-4 animate-in slide-in-from-top-4 duration-300 shadow-2xl">
           <nav className="flex flex-col space-y-2">
             {navLinks.map((link) => {
-              const isActive = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+              const isActive = link.href === "/iptv-subscription" ? pathname === "/iptv-subscription" : pathname.startsWith(link.href);
               return (
                 <Link
                   key={link.label}

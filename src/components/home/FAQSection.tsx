@@ -120,6 +120,19 @@ const faqs: FAQItem[] = [
       </p>
     ),
   },
+  {
+    id: 10,
+    question: "Does VIPSATV include Indian and Hindi channels?",
+    answer: (
+      <p>
+        Yes. Every VIPSATV plan includes Indian IPTV channels at no extra cost: Hindi entertainment and Bollywood movie channels, Punjabi, Tamil and Telugu channels, Hindi news, devotional channels and live cricket, plus Indian movies and web series on demand. Read our{" "}
+        <Link href="/blog/indian-iptv-subscription-hindi-channels" className="text-[#FFB800] underline hover:text-white transition-colors">
+          Indian IPTV guide
+        </Link>
+        {" "}for the full details.
+      </p>
+    ),
+  },
 ];
 
 export default function FAQSection() {

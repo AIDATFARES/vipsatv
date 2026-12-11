@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     "anti-freeze IPTV",
     "buy IPTV",
     "Firestick IPTV",
+    "Indian IPTV",
+    "Hindi IPTV channels",
   ],
   icons: {
     icon: "/icon.png",
@@ -37,13 +39,13 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   alternates: {
-    canonical: "https://www.vipsatv.pro",
+    canonical: "https://www.vipsatv.pro/iptv-subscription",
   },
   openGraph: {
     title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
     description:
       "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
-    url: "https://www.vipsatv.pro",
+    url: "https://www.vipsatv.pro/iptv-subscription",
     siteName: "VIPSATV",
     locale: "en_US",
     type: "website",
@@ -81,7 +83,7 @@ export default function RootLayout({
               
               {/* Brand Column */}
               <div className="lg:col-span-2 space-y-4">
-                <Link href="/" className="inline-block">
+                <Link href="/iptv-subscription" className="inline-block">
                   <BrandLogo />
                 </Link>
                 <p className="text-sm text-[#94A3B8] leading-relaxed max-w-sm">
@@ -99,9 +101,9 @@ export default function RootLayout({
                   Quick Links
                 </h4>
                 <ul className="space-y-2.5 text-sm text-[#94A3B8]">
-                  <li><Link href="/" className="hover:text-[#FFB800] transition-colors">Home</Link></li>
+                  <li><Link href="/iptv-subscription" className="hover:text-[#FFB800] transition-colors">Home</Link></li>
                   <li><Link href="/pricing" className="hover:text-[#FFB800] transition-colors">IPTV Subscription</Link></li>
-                  <li><Link href="/#pricing" className="hover:text-[#FFB800] transition-colors">Pricing</Link></li>
+                  <li><Link href="/iptv-subscription#pricing" className="hover:text-[#FFB800] transition-colors">Pricing</Link></li>
                   <li><Link href="/channels" className="hover:text-[#FFB800] transition-colors">Channel List</Link></li>
                   <li><Link href="/installation" className="hover:text-[#FFB800] transition-colors">Tutorials</Link></li>
                   <li><Link href="/contact" className="hover:text-[#FFB800] transition-colors">Contact</Link></li>

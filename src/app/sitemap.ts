@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Define static routes
   const staticRoutes: MetadataRoute.Sitemap = [
     {
-      url: `${baseUrl}`,
+      url: `${baseUrl}/iptv-subscription`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1,

@@ -78,6 +78,16 @@ const categoryCards = [
     highlight: "Global Reach",
   },
   {
+    icon: Globe2,
+    title: "Indian & Hindi Channels",
+    items: [
+      "Hindi entertainment, Bollywood movies & Hindi news",
+      "Punjabi, Tamil, Telugu & other regional channels",
+      "Live cricket, devotional & Hindi kids channels"
+    ],
+    highlight: "Indian IPTV",
+  },
+  {
     icon: Layers3,
     title: "Series & Shows",
     items: [

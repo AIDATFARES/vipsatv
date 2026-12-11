@@ -24,8 +24,10 @@ import { post6 } from "./posts/post-6-internet-speed";
 import { post7 } from "./posts/post-7-firestick-setup";
 import { post8 } from "./posts/post-8-sports-streaming";
 import { post9 } from "./posts/post-9-black-screen-fix";
+import { post10 } from "./posts/post-10-indian-iptv";
 
 export const blogPosts: BlogPost[] = [
+  post10,
   post1,
   post2,
   post3,

@@ -42,7 +42,7 @@ const regions: RegionInfo[] = [
     name: "International",
     code: "INT",
     tagline: "Global Cultural & Regional Streams",
-    highlights: ["Latin America Channels", "Arabic & Middle Eastern", "Asian & African Networks", "Worldwide News Feeds"],
+    highlights: ["Indian & Hindi Channels", "Arabic & Middle Eastern", "Latin America Channels", "Asian & African Networks"],
     color: "#10B981",
   },
 ];
@@ -67,7 +67,7 @@ export default function GlobalCoverageSection() {
             VIPSATV Premium Entertainment From <Link href="/channels" className="text-white hover:text-[#FFB800] underline decoration-[#FFB800]/50 underline-offset-4 transition-colors">Around The World</Link>
           </h2>
           <p className="text-[#94A3B8] text-base sm:text-lg">
-            Stream high-definition broadcasts from the United States, Canada, the United Kingdom, Europe, and international regions with our versatile <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">subscription plans</Link> or view our <Link href="/channels" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">complete channel directory</Link>.
+            Stream high-definition broadcasts from the United States, Canada, the United Kingdom, Europe, India and other international regions with our versatile <Link href="/pricing" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">subscription plans</Link> or view our <Link href="/channels" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">complete channel directory</Link>.
           </p>
         </div>
 

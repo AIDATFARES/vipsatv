@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description:
     "Join 45,000+ happy cord-cutters streaming live TV, sports, movies and international series in 4K UHD with VIPSATV. Instant activation & anti-buffer technology.",
   alternates: {
-    canonical: "/",
+    canonical: "/iptv-subscription",
   },
 };
 
