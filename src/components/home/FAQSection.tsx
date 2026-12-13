@@ -99,7 +99,7 @@ const faqs: FAQItem[] = [
     question: "What is the refund policy?",
     answer: (
       <p>
-        We want you to be completely confident in your subscription. We encourage all new customers to test our service with a 24-hour trial prior to long-term purchase. For full details on cancellation and refund windows, please review our official{" "}
+        We want you to be completely confident in your subscription. We encourage all new customers to test our service with a free trial prior to long-term purchase. For full details on cancellation and refund windows, please review our official{" "}
         <Link href="/refund-policy" className="text-[#FFB800] underline hover:text-white transition-colors">
           Refund Policy
         </Link>

@@ -230,7 +230,7 @@ export default function PricingSection() {
           })}
         </div>
 
-        {/* Free 24H Trial Banner */}
+        {/* Free Trial Banner */}
         <div className="mt-16 max-w-3xl mx-auto rounded-2xl glass-card p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border-l-4 border-l-[#FFB800]">
           <div className="flex items-center gap-4 text-left">
             <div className="w-12 h-12 rounded-xl bg-[#FFB800]/10 border border-[#FFB800]/30 flex items-center justify-center shrink-0">
@@ -241,13 +241,13 @@ export default function PricingSection() {
                 Want to test before subscribing?
               </h4>
               <p className="text-xs sm:text-sm text-[#94A3B8]">
-                Request a 24-hour test line to verify stream stability on your favorite device with our easy <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">setup guide</Link>, or browse our <Link href="/faq" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">frequently asked questions</Link>.
+                Request a free test line to verify stream stability on your favorite device with our easy <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">setup guide</Link>, or browse our <Link href="/faq" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">frequently asked questions</Link>.
               </p>
             </div>
           </div>
 
           <a
-            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%2024H%20trial%20for%20VIPSATV."
+            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%20trial%20for%20VIPSATV."
             target="_blank"
             rel="noreferrer"
             className="btn-primary-gold px-7 py-3 text-xs font-black tracking-wider uppercase shrink-0"

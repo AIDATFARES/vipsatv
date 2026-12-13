@@ -62,12 +62,12 @@ export default function HeroSection() {
           </a>
           
           <a
-            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%2024H%20trial%20for%20VIPSATV."
+            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%20trial%20for%20VIPSATV."
             target="_blank"
             rel="noreferrer"
             className="btn-secondary-purple w-full sm:w-auto px-9 py-4 text-sm sm:text-base font-extrabold tracking-wider uppercase gap-2 group"
           >
-            <span className="relative z-10">Free Trial 24H</span>
+            <span className="relative z-10">Free Trial</span>
             <Sparkles className="w-4.5 h-4.5 relative z-10 transform group-hover:rotate-45 group-hover:scale-125 transition-transform duration-300 text-yellow-200" />
           </a>
         </div>

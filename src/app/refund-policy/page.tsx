@@ -23,7 +23,7 @@ const sections = [
     title: "1. Satisfaction Commitment",
     content: (
       <p className="text-sm text-[#94A3B8] leading-relaxed">
-        At VIPSATV, we strive to deliver consistent, high-performance streaming services. We encourage all prospective clients to test their setup using our 24-hour trial prior to committing to extended multi-month{" "}
+        At VIPSATV, we strive to deliver consistent, high-performance streaming services. We encourage all prospective clients to test their setup using our free trial prior to committing to extended multi-month{" "}
         <Link href="/pricing" className="text-[#FFB800] underline hover:text-white">
           subscription plans
         </Link>

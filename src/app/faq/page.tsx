@@ -86,7 +86,7 @@ const faqs: FAQItem[] = [
     question: "What is the refund policy?",
     answer: (
       <p>
-        We want you to be completely satisfied with your streaming experience. We recommend requesting a 24-hour trial to test device compatibility before purchasing extended plans. Review our full{" "}
+        We want you to be completely satisfied with your streaming experience. We recommend requesting a free trial to test device compatibility before purchasing extended plans. Review our full{" "}
         <Link href="/refund-policy" className="text-[#FFB800] underline hover:text-white transition-colors">
           Refund Policy
         </Link>{" "}

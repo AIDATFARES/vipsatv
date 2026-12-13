@@ -325,13 +325,13 @@ export default function PricingPageContent() {
                 Want to test before subscribing?
               </h4>
               <p className="text-xs sm:text-sm text-[#94A3B8]">
-                Request a 24-hour test line to verify stream stability on your favorite device using our <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">device guides</Link>.
+                Request a free test line to verify stream stability on your favorite device using our <Link href="/installation" className="text-white/90 hover:text-[#FFB800] underline decoration-[#FFB800]/40 underline-offset-2 transition-colors">device guides</Link>.
               </p>
             </div>
           </div>
 
           <a
-            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%2024H%20trial%20for%20VIPSATV."
+            href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%20trial%20for%20VIPSATV."
             target="_blank"
             rel="noreferrer"
             className="btn-primary-gold px-7 py-3 text-xs font-black tracking-wider uppercase shrink-0"

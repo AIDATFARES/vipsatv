@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | VIPSATV™",
   },
   description:
-    "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
+    "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & a free trial.",
   keywords: [
     "VIPSATV",
     "IPTV subscription",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
     description:
-      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
+      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & a free trial.",
     url: "https://www.vipsatv.pro/iptv-subscription",
     siteName: "VIPSATV",
     locale: "en_US",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "VIPSATV™ | Premium IPTV Subscription Provider · 4K Live TV & Sports",
     description:
-      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & 24h VIP trial.",
+      "Stream 25,000+ live 4K channels, PPV sports events & 120,000+ movies with VIPSATV. Anti-freeze server technology, 99.9% uptime, instant setup & a free trial.",
   },
 };
 

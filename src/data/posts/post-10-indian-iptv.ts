@@ -13,7 +13,7 @@ export const post10: BlogPost = {
   image: "/blog/vipsatv-indian-iptv.jpg",
   coverImage: "/blog/vipsatv-indian-iptv.jpg",
   metaTitle: "VIPSATV Indian IPTV: Hindi Channels & Live Cricket 2027",
-  metaDescription: "VIPSATV Indian IPTV: Hindi, Punjabi, Tamil and Telugu channels, live cricket and Bollywood movies in HD and 4K, with a free 24h trial and 24/7 support.",
+  metaDescription: "VIPSATV Indian IPTV: Hindi, Punjabi, Tamil and Telugu channels, live cricket and Bollywood movies in HD and 4K, with a free trial and 24/7 support.",
   content: `For millions of Indian families living in the USA, Canada, the United Kingdom, Europe and the Gulf, the evening serial, the Sunday Bollywood film and the big cricket match are more than television. They are a way to stay close to home, to share the same stories as parents and cousins back in India, and to give children a daily link to Hindi, Punjabi, Tamil or Telugu. The problem has always been access: satellite dishes are expensive and limited, cable packages abroad carry only a handful of desi channels, and juggling five different streaming apps quickly becomes costly.
 
 An **Indian IPTV subscription** solves this in one step. Instead of a dish or a cable box, your live channels arrive over your normal internet connection, inside one app, on the devices you already own. This guide explains what Indian IPTV is, which channel categories matter most, how to watch live cricket without delay, which devices work best, how much internet speed you need, and how to set everything up with **VIPSATV**, whose lineup includes a full section of Indian and Hindi channels next to our USA, Canada, UK and European packages.
@@ -134,7 +134,7 @@ Getting started takes only a few minutes:
 5. **Open the Indian groups.** In the live TV list, open the groups starting with "India" or with the language you want: Hindi, Punjabi, Tamil, Telugu and so on.
 6. **Add favourites.** Mark the channels you watch every day as favourites so they appear at the top of the list.
 
-Not sure yet? You can request a **free 24-hour trial** through WhatsApp from our pricing or contact page and test the Indian channels on your own device before you pay.
+Not sure yet? You can request a **free trial** through WhatsApp from our pricing or contact page and test the Indian channels on your own device before you pay.
 
 ## VIPSATV Plans for Indian Viewers
 
@@ -176,7 +176,7 @@ Yes. The sports section carries the main cricket broadcasters, so you can follow
 For one 4K stream we recommend 25 to 30 Mbps on a stable connection. Full HD needs about 15 to 20 Mbps, and HD about 10 Mbps.
 
 ### Can I try the Indian channels before buying?
-Yes. You can request a free 24-hour trial on WhatsApp and check the Indian channels, picture quality and stability on your own device before choosing a plan.
+Yes. You can request a free trial on WhatsApp and check the Indian channels, picture quality and stability on your own device before choosing a plan.
 
 ### Which device is best for watching Indian IPTV?
 A Firestick 4K or an Android TV box is the easiest and most stable option for most families. Samsung and LG Smart TVs, Apple TV, phones, tablets and computers also work.
@@ -185,6 +185,6 @@ A Firestick 4K or an Android TV box is the easiest and most stable option for mo
 
 Indian IPTV brings the channels you grew up with into any home in the world: Hindi serials in the evening, live cricket at the weekend, Bollywood films on Friday night and regional channels for every language spoken at your table. With VIPSATV, all of this sits inside one subscription with 25,000+ live channels and 120,000+ movies and series, on the devices you already use.
 
-Compare our [VIPSATV plans](/pricing), follow the [setup guide for your device](/installation), or [contact our team](/contact) to request your free 24-hour trial and test the Indian channels today.
+Compare our [VIPSATV plans](/pricing), follow the [setup guide for your device](/installation), or [contact our team](/contact) to request your free trial and test the Indian channels today.
 `
 };
